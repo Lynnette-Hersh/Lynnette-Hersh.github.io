@@ -1,0 +1,565 @@
+0: [Heading 1] Website name: lynnettehersh.com
+1: [normal] Model website: https://chelsiecrillylmft.com/ (But keep calm pastel colors like  or )
+3: [Heading 1] Website Structure
+5: [normal] There should be four main tabs (Welcome, Experience, Resources for Neurodivergent Clients, Contact). Under the Experience tab should be three sub-tabs (Clinical, Research, Teaching). Under the Resources for Neurodivergent Clients there should be five sub-tabs (About Neurodiversity-Affirming Care, Advocacy and Community, Crisis Support, Planning and Organizational, Strengths). Under the About Neurodiversity-Affirming Care sub-sub-tab should be a tab called Accommodation Checklist. Under the Advocacy and Community tab there should be five different sub-sub-tabs (Global Advocacy Resources, Facebook Groups, Subreddits, Intersectional Spaces, Substance Use/Addiction Recovery Groups). After you see the outline below, I will also have the content for under each tab.
+7: [normal] Welcome
+8: [normal] Experience
+9: [normal] Clinical
+10: [normal] Research
+11: [normal] Teaching
+12: [normal] Resources for Neurodivergent Clients
+13: [normal] About Neurodiversity-Affirming Care
+14: [normal] Accommodation Checklist
+15: [normal] Advocacy and Community
+16: [normal] Global Advocacy Resources
+17: [normal] Facebook Groups
+18: [normal] Subreddits
+19: [normal] Intersectional Spaces
+20: [normal] Substance Use/Addiction Recovery Groups
+21: [normal] Crisis Support
+22: [normal] Planning and Organizational
+23: [normal] Strengths
+24: [normal] Contact
+26: [normal] CONTENT
+28: [Heading 1] Welcome
+30: [normal] Welcome!
+32: [normal] My name is Lynnette Hersh, and thank you for visiting my website. I am currently a Clinical Psychology PsyD candidate at Alliant University, San Francisco Bay Area. 
+34: [normal] Although I have developed many interests across the field of clinical psychology, I have held a long-standing interest in working with neurodivergent people in a variety of mental health treatment settings. I strongly value neurodiversity-affirming care and believe in supporting clients in ways that honor their identities, strengths, and lived experiences. Outside of my professional life, I enjoy spending time with friends and family, working on art projects, watching documentaries, and traveling the world. 
+36: [normal] This website includes information about my clinical, research, and teaching background, as well as resources for neurodivergent people that may be helpful to clients and colleagues.
+40: [Heading 1] Experience
+42: [Heading 2] Clinical
+44: [normal] Through my clinical experiences, I worked with children and adults from a diverse range of backgrounds, including people with disabilities, immigrants, members of the LGBTQIA+ community, formerly incarcerated individuals, medical patients experiencing chronic pain, and those diagnosed with severe mental illness and/or neurocognitive disorders across the DSM. Many of the clients I have worked with are affected by housing insecurity or other financial hardship, faced gang violence, are in the process of substance use recovery, are veterans impacted by war, and/or are survivors of sexual/domestic violence. 
+46: [normal] Applied Experience: 
+48: [normal] Medical Hill Healthcare Center: Third-Year Practicum Trainee (Jun 2025 - Present)
+50: [normal] HOPE Program: Second-Year Practicum Trainee (Jun 2024 - Apr 2025)
+52: [normal] La Familia Counseling Services: First-Year Practicum Trainee (Nov 2023 - Jun 2024)
+54: [normal] National Eating Disorders Association: HelpLine Counselor (Oct 2021 - Apr 2023)
+56: [normal] Crisis Text Line: Crisis Counselor (Jul 2021 - Jun 2022)
+58: [normal] The Trevor Project: Crisis Counselor (May 2021 - May 2022)
+60: [normal] UC Davis MIND Institute: Social Skills Group Co-Leader (Dec 2021 - May 2022) and Information and Resource Center Volunteer (Jun 2017- Oct 2018)
+62: [normal] United Cerebral Palsy of Sacramento and Northern California: Respite Care Provider (Oct 2020 - Jan 2022)
+64: [normal] Center for Autism and Related Disorders: Behavior Technician (Jun 2019 - Sept 2019)
+66: [normal] Folsom Child Wellness: Clinical Psychology Volunteer (Jun 2018 - July 2018)
+68: [normal] Assessment Experience:
+70: [normal] Behavioral/Personality Inventories
+72: [normal] Adult Repetitive Behaviours Questionnaire, 2nd edition (RBQ-2A)
+73: [normal] Behavioral Assessment System for Children, 3rd Edition - Behavioral and Emotional Screening Children (BASC-3 BESS); Parent Form and Student Form
+74: [normal] Clinician-Administered PTSD Scale for DSM-5 Revised (CAPS-5-R)
+75: [normal] House Tree Person Projective Drawing Technique (HTP) and Kinetic Family Drawing
+76: [normal] Millon Adolescent Clinical Inventory, 2nd Edition (MACI-II)
+77: [normal] Minnesota Multiphasic Personality Inventory-3 (MMPI-3)
+78: [normal] Perceived Stress Scale (PSS)
+79: [normal] Personality Assessment Inventory (PAI)
+80: [normal] Personality Assessment Screener (PAS)
+81: [normal] Personality Inventory for DSM-5, Adult  (PID-5 - Adult)
+82: [normal] Roberts, 2nd Edition (Roberts-II) 
+83: [normal] Rotter Incomplete Sentence Completion Test (RISB)
+84: [normal] Thematic Apperception Test (TAT)
+85: [normal] University of Rhode Island Change Assessment Scale (URICA)
+87: [normal] Cognitive, Visual Motor, & Neuropsychological Tests
+89: [normal] Comprehensive Trail Making Test, 2nd Edition (CTMT-II)
+90: [normal] Mini Mental Status Examination, 2nd Edition (MMSE-2)
+91: [normal] Montreal Cognitive Assessment, Version 8.3 (MoCA)
+92: [normal] Montreal Cognitive Assessment, Blind, Version 7.1 (MoCA-BLIND)
+93: [normal] Saint Louis University Mental Status Examination (SLUMS)
+94: [normal] Wechsler Adult Intelligence Scale, 4th Edition (WAIS-IV) 
+95: [normal] Wechsler Individual Achievement Test 4th Edition (WIAT-IV)
+96: [normal] Wechsler Intelligence Scale for Children 5th Edition (WISC-V)
+97: [normal] Wide Range Achievement Test, 5th Edition (WRAT-5)
+99: [normal] Diagnostic Interview Protocols
+101: [normal] Autism Diagnostic Observation Schedule, 2nd edition, Module 4 (ADOS-2, Module 4)
+103: [normal] Forensic/Risk Assessment
+105: [normal] Brief Situational Confidence List Questionnaire (BSCQ)
+106: [normal] Criminal Sentiments Scale, Modified (CSS-Modified)
+107: [normal] Level of Service/Case Management Inventory (LS/CMI)
+108: [normal] LOOK Assessment
+109: [normal] Sex Offender Treatment Readiness Scale (SOTRS)
+110: [normal] STABLE-2007 
+111: [normal] Static-99R
+112: [normal] Suicide Risk Assessment (from Crisis Text Line, the Trevor Project, and National Eating Disorder Association)
+113: [normal] Tarasoff Risk Assessment (from Crisis Text Line, the Trevor Project, and National Eating Disorder Association)
+115: [normal] Symptom Inventories
+117: [normal] Beck Depression Inventory, 2nd edition (BDI-II)
+118: [normal] Connors’ Adult ADHD Rating Scales, Self-Report, Long-Version (CAARS-S:L)
+119: [normal] Dissociative Symptoms Scale (DSS)
+120: [normal] DSM-5 Self-Rated Level 1 Cross-Cutting Symptom Measure, Adult
+121: [normal] Eating Disorder Examination Questionnaire (EDE-Q)
+122: [normal] General Anxiety Disorder-7 Scale (GAD-7)
+123: [normal] Geriatric Depression Scale-15 (GDS-15)
+124: [normal] Katz Index of Independence in Activities of Daily Living (ADL)
+125: [normal] Lawton-Brody Instrumental Activities of Daily Living Scale (IADL)
+126: [normal] Modified Mini Screen (MMS)
+127: [normal] Mood Disorder Questionnaire (MDQ)
+128: [normal] Ritvo Autism and Asperger's Diagnostic Scale- Revised (RAADS-R)
+129: [normal] Social Responsiveness Scale, 2nd edition (SRS-2)
+130: [normal] Yale-Brown Obsessive Compulsive Scale (Y-BOCS) 
+132: [Heading 2] Research
+134: [normal] My research interests involve building greater inclusivity, equity, and accessibility of mental health services for autistic people. I began my research training at the University of California, Davis in the Laboratory for Basic and Translational Cognitive Neuroscience, where I collected and analyzed EEG and eye-tracking data on attention, working memory, and emotional processing, and later continued this work in the Neurocognitive Development Laboratory studying sensory processing in autistic children. Working alongside autism researchers engaged with the neurodiversity movement shaped my commitment to research that is responsive to lived experience. At the same time, my clinical work exposed me to the mental health disparities faced by neurodivergent clients, including burnout related to masking and limited access to affirming care. This directly informed my dissertation examining autistic adults’ evaluations of mental health service accommodations to guide more supportive practice. Ultimately, the motivation behind my work reflects my philosophy that the inclusion of neurodiversity in psychological science elevates societal health and safety in research, clinical practice, and education.
+136: [normal] Publications:
+138: [normal] Hersh, L., Dwyer, P., Kapp, S.K., Shevchuk-Hill, S., Mair, A.P.A., Gurba, A., Killgallon, E., Chang, 
+139: [normal] D.S., Rivera, S.M., & Gillespie-Lynch, K. (2024). Community member views on autism 
+140: [normal] intervention: Effects of closeness to autistic people with intellectual disabilities and nonspeaking autistic people. Autism in Adulthood. https://doi.org/10.1089/aut.2023.0202
+142: [normal] Dwyer, P., Hersh, L., Kapp, S.K., Rivera, S., Gillespie-Lynch, K. (2025). Brief report: Neurodiversity
+143: [normal] movement identification influences perceived appropriateness of terms used to describe autism. Autism in Adulthood. https://doi.org/10.1089/aut.2024.0297
+145: [normal] Dwyer, P., Gurba, A., Kapp, S.K., Killagon, E., Hersh, L., Chang, D.S., Rivera., S.M., Gillespie-Lynch, 
+146: [normal] K. (2023). Community member views of neurodiversity, models of disability, and autism intervention: mixed-methods reveal shared goals and key tensions. Autism. https://doi.org/10.1177/13623613241273029
+148: [normal] Conference Presentations:
+150: [normal] Hersh, L., Dwyer, P., Gillespie-Lynch, K., Kapp, S. K., Gurba, A., Chang, D. S., & Rivera, S. M. (2022, 
+151: [normal] May). Differences in neurodiversity movement support levels between gender identity and racial/ethnic groups [Conference presentation]. UC Davis Psychology Conference, University of California, Davis, CA, United States. http://dx.doi.org/10.13140/RG.2.2.26612.94088
+153: [normal] Hersh, L., Dwyer, P., Kapp, S. K., Gillespie-Lynch, K., Chang, D. S., & Rivera, S. M. (2022, April). 
+154: [normal] How should we talk about autism? Terminology preferences and support for the neurodiversity movement [Conference presentation]. Stanford Research Conference, Stanford University, CA, United States. http://dx.doi.org/10.13140/RG.2.2.36679.27042
+156: [normal] Hersh, L., Dwyer, P., Kapp, S.K., Gillespie-Lynch, K., Chang, D.S., & Rivera, S.M. (2022, January). 
+157: [normal] 	Stakeholder views of autism interventions: Effects of closeness to autistic people with high 
+158: [normal] support needs [Conference presentation]. National Collegiate Research Conference, Harvard University, MA, USA.
+160: [normal] Gurba, A., Dwyer, P., Kapp, S.K., Hersh, L., Rivera, S.M., Lerner, M., Gillespie-Lynch, K. (2024, 
+161: [normal] May). Autistic adults’ perspectives on neurodiversity and intervention goals vary by diagnostic 
+162: [normal] status, age, and autistic traits. [Conference 
+163: [normal] presentation]. International Society for Autism Research Conference, Melbourne, Australia.
+165: [normal] Dwyer, P., Gurba, A., Kapp., S.K., Killagon, E., Hersh, L., Shevchuk-Hill, S., Chang, D.S., Rivera, 
+166: [normal] S.M., Gillespie-Lynch, K. (2023, May). Community views on neurodiversity, models of disability, 
+167: [normal] and autism supports: Attributing disability to society ≠ rejecting individual-focused intervention. 
+168: [normal] [Conference presentation]. International Society for Autism Research Conference, Stockholm, Sweden. http://dx.doi.org/10.13140/RG.2.2.30282.95683
+170: [normal] Dwyer, P., Kapp, S. K., Gurba, A., Killagon, E., Gillespie-Lynch, K., Hersh, L., Shevchuk-Hill, S.,
+171: [normal]  Chang, D. S., & Rivera, S.M. (2023, March). The neurodiversity movement and its implications
+172: [normal]  for interventions: Do community members’ own words highlight tensions close-ended scales
+173: [normal]  miss? [Conference presentation]. It Takes All Kinds Of Minds Conference, Edinburgh, UK. https://www.youtube.com/watch?v=x2oc0yIgGYk
+175: [Heading 2] Teaching
+177: [normal] Teaching has been a central part of my professional development and has deeply informed my clinical and research work. Across my roles, I have worked with students across the lifespan from diverse cultural, socioeconomic, and educational backgrounds. My favorite experiences have been supporting community college students with disabilities, multilingual learners, and first-generation transfer students as they pursued research opportunities at the University of California, Davis. Whether assisting a student with academic writing or mentoring them in their broader professional development, I see education as an empowering and collaborative endeavor for both the student and the instructor. 
+179: [normal] Teaching Experience:
+181: [normal] Los Rios Community College District (Cosumnes River College and Folsom Lake College): Peer Tutor for Communications, English, and Psychology (Dec 2019 - Dec 2024)
+183: [normal] UC Davis Transfer Research Society: Peer Advisor and Panelist (Nov 2021 - Dec 2022)
+185: [normal] Mercy Housing: Camp Counselor (Jun 2018 - July 2018)
+187: [normal] Kumon North America, Inc.: Assistant Instructor (Feb 2017 - Jun 2019)
+189: [normal] Folsom Taekwondo: Junior Instructor (Jun 2016 - Dec 2018)
+191: [Heading 1] Resources for Neurodivergent Clients
+193: [normal] This resource section is intended as a helpful starting point for exploring topics related to mental health concerns common in the neurodivergent population. Please refer to the different tabs available to navigate different categories of resources. 
+195: [normal] Please note that the organizations, readings, and support options listed here are shared for informational purposes only. They are not sponsored, and I am not affiliated with or compensated by any of them. I am providing these suggestions to increase accessibility and awareness, not as professional advice or formal endorsement. 
+197: [Heading 2] About Neurodiversity-Affirming Care
+199: [normal] What do “neurodiverse” and “neurodivergent” mean?
+201: [normal] The term neurodiversity was popularized by Australian sociologist Judy Singer, who described neurological variation as a normal part of human diversity12. Relatedly, the term neurodiverse describes a group, community, or environment that includes a range of neurological differences, which include neurodivergent and neurotypical people. Neurodivergent individuals have neurological development or cognitive characteristics that differ from typical norms, such as those of autism and ADHD. Autistic advocates such as Jim Sinclair reinforced the perspective that autism is a part of neurodiversity, emphasizing that autism is a way of being rather than a condition to cure11. Inspired by these ideas, the neurodiversity movement encourages systems including education, law, and mental health care to value neurodivergent differences3 and provide supportive accommodations rather than attempting to normalize behavior to societal expectations6. 
+203: [normal] What is “neurodiversity-affirming care” or “neuroaffirming care”?
+205: [normal] Neurodiversity-affirming care or neuroaffirming care refers to practices that validate and respect neurodivergent people’s lived experiences. Although there is no universally agreed-upon guidance about what exactly constitutes this kind of care4, information from past research5,6,10  as well as clinicians and autistic advocates7,8,9 show that these approaches are strengths-based, are person-centered, and can be applied across different environments (health care, school, work). Access to neurodiversity-affirming care is often limited1,2,9, making it challenging but valuable for professionals to develop broadly useful training.
+207: [normal] How can mental health clinicians provide this kind of care?
+209: [normal] Neurodiversity-affirming care in mental health treatment can help create spaces where neurodivergent clients feel understood, empowered, and supported. Clinicians can listen to and validate clients’ experiences, use strengths-based approaches that highlight skills and interests, collaborate with clients on care decisions, and offer accommodations (see the “Accommodation Checklist” tab). 
+211: [normal] References 
+213: [normal] [1] Adams, D., & Young, K. (2021). A systematic review of the perceived barriers and 
+214: [normal] facilitators to accessing psychological treatment for mental health problems 
+215: [normal] in individuals on the autism spectrum. Review Journal of Autism and 
+216: [normal] Developmental Disorders, 8, 436-453. 
+217: [normal] https://doi.org/10.1007/s40489-020-00226-7 
+219: [normal] [2] All-Party Parliamentary Group on Autism. (2019). Autism Act: 10 years on. 
+220: [normal] https://pearsfoundation.org.uk/wp-content/uploads/2019/09/APPGA-Autism-Act-Inquiry-
+221: [normal] Report.pdf 
+
+222: [normal] [3] Austin, R., & Pisano, G. (2017). Neurodiversity as a Competitive Advantage. Harvard 
+223: [normal] Business Review, 95(3), 96-103. 
+225: [normal] [4] Authentistic Research Collective (2021). Psychological therapy for autistic adults: A curious
+226: [normal]  approach to making adaptations. Authentistic Research Collective.
+227: [normal]  https://www.authentistic.uk/
+
+228: [normal] [5] Delgado, D., LaPoint, S.C., Simmons, G.L., Heinly, J.M., Shepherd, W., Kiernan, B., 
+229: [normal] Brookman-Frazee, L., Storch, E., Maddox., B. (2024). “He Just Wants Someone to Hear Him and Listen to Him”: Barriers and facilitators to autistic youth with anxiety receiving quality mental healthcare. Journal of Autism and Developmental Disorders. 
+230: [normal] https://doi.org/10.1007/s10803-024-06574-1
+232: [normal] [6] Dwyer, P. (2022). The neurodiversity approach(es): what are they and what do 
+233: [normal] they mean for researchers? Human Development, 66(2), 73-92. 
+234: [normal] https://doi.org/10.1159/000523723
+
+235: [normal] [7] Lipinski, S., Blanke, E. S., Suenkel, U., & Dziobek, I. (2019). Outpatient psychotherapy for 
+236: [normal] adults with high-functioning autism spectrum condition: Utilization, treatment 
+237: [normal] satisfaction, and preferred modifications. Journal of Autism and Developmental Disorders, 49(3), 1154-1168. https://doi.org/10.1007/s10803-018-3797-1
+
+238: [normal] [8] National Autistic Society. (2021). Good practice guide for professionals delivering talk 
+239: [normal] therapies for autistic adults and children. National Autistic Society.
+240: [normal] https://s2.chorus-mk.thirdlight.com/file/24/asDKIN9as.klK7easFDsalAzTC/NAS-Good-
+241: [normal] Practice-Guide-A4.pdf 
+
+242: [normal] [9] NHS England. (2023). Meeting the needs of autistic adults in mental health services: 
+243: [normal] Guidance for integrated care boards, health organisations and wider system partners. 
+244: [normal] NHS England. https://www.england.nhs.uk/wp-content/uploads/2023/12/B1800-
+245: [normal] meeting-the-needs-of- autistic-adults-in-mental-health-services.pdf
+247: [normal] [10] Paynter, J., Sommer, K., & Cook, A. (2025). How can we make therapy better for autistic
+248: [normal]  adults? Autistic adults’ ratings of helpfulness of adaptations to therapy. Autism, 0(0). 
+249: [normal] https://doi.org/10.1177/13623613251313569
+251: [normal] [11] Sinclair, J. (1993). Don’t mourn for us. Our Voice, 1(3). 
+252: [normal] http://www.autreat.com/dont_mourn.html 
+254: [normal] [12] Singer, Judy (1998). Odd people in: The birth of community amongst people on the autistic 
+255: [normal] spectrum: A personal exploration of a new social movement based on neurological 
+256: [normal] diversity [Undergraduate Honors Thesis, University of Technology Sydney].
+257: [normal] https://web.archive.org/web/20221115023408/https://www.academia.edu/27033194 
+258: [Heading 3] Accommodation Checklist
+260: [normal] This accommodation checklist is designed to help mental health providers and their clients discuss ways to make services more accessible and supportive. Clinicians are welcome to share the list with clients, who can review it and place a checkmark next to the accommodations they would like to explore incorporating into their care. This checklist is intended to serve as a starting point for an ongoing dialogue that can help sessions feel safer, more collaborative, and better aligned with individual needs.
+262: [normal] Please note that the linked document cannot be edited directly. To complete your own version, click File → Make a copy to create an editable copy in your Google Drive. You may also click File → Download to save it in your preferred format (e.g., PDF or Word document), or use the printer icon (or Ctrl+P) to print a hard copy. 
+264: [normal] Accommodation Checklist: https://docs.google.com/document/d/1ju-rNNrPoKYUIo9bqYuiZfVCyoClLcPR6wnEovQZWwY/edit?usp=sharing 
+266: [Heading 2] Advocacy and Community
+268: [normal] This page is intended as a resource hub for neurodivergent advocacy and community support. The list of resources is not exhaustive, and some resources may be more active than others. There are many groups and spaces listed here, and it is completely okay to explore them at your own pace. Finding a community that feels right may take time, and even if you find one that fits well, it may not always be perfect. These resources are offered for those seeking connection or information, but engaging with them is not necessary for navigating or exploring neurodivergent identities. Feedback and suggestions for additional resources are always welcome (see the Contact page)!
+270: [Heading 3] Global Advocacy Resources:
+272: [Heading 4] General Neurodiversity/Disability
+273: [normal] Council for Learning Disabilities: https://council-for-learning-disabilities.org/ 
+274: [normal] Disability Visibility Project: https://disabilityvisibilityproject.com
+275: [normal] Everything Neurodiversity: https://www.everythingneurodiversity.com 
+276: [normal] Learning Disabilities Association of America: https://ldaamerica.org/ 
+277: [normal] National Disability Rights Network: https://www.ndrn.org
+278: [normal] Neurodevelopmental Neurodiversity Network: https://www.neurodnetwork.com/ 
+279: [normal] Neurodivergent Rebel: https://neurodivergentrebel.com/ 
+280: [normal] Neurodiverse Alliance: https://www.neurodiversealliance.org 
+281: [normal] Neurodiversity Network: https://www.neurodiversitynetwork.net/ 
+282: [normal] Neurodiversity Wellness: https://neurodiversitywellness.com
+283: [normal] Neurohub Community Ltd: https://neurohubcommunity.org/ 
+284: [normal] The Neurodiversity Network: https://www.theneurodiversitynetwork.com/ 
+285: [normal] Understood.org: https://www.understood.org
+286: [Heading 4] Autism-Specific 
+287: [normal] Association for Autism and Neurodiversity (AANE): https://www.aane.org
+288: [normal] Autism Acceptance: https://autismacceptance.com
+289: [normal] Autistic and Unapologetic: https://autisticandunapologetic.com/ 
+290: [normal] Autism Aspergers Spectrum Coalition for Education Networking and Development (AASCEND): https://www.aascend.org
+291: [normal] Autism Level UP!: https://autismlevelup.com 
+292: [normal] Autism Society of America: https://autismsociety.org
+293: [normal] Autistic Self Advocacy Network (ASAN): https://autisticadvocacy.org
+294: [normal] Autisticality: https://www.autisticality.co.uk/ 
+295: [normal] College Autism Network: https://collegeautismnetwork.org
+296: [normal] Embrace Autism: https://embrace-autism.com
+297: [normal] Global and Regional Asperger Syndrome Partnership (GRASP): https://grasp.org
+298: [normal] Global & Regional Autism Spectrum Partnership: https://grasp.org
+299: [normal] Pathological Demand Avoidance Society: https://www.pdasociety.org.uk
+300: [normal] The Art of Autism: https://the-art-of-autism.com/ 
+301: [normal] Thinking Person’s Guide to Autism: https://thinkingautismguide.com
+302: [Heading 4] ADHD-Specific
+303: [normal] ADDitude Magazine: https://www.additudemag.com
+304: [normal] American Professional Society of ADHD and Related Disorders (APSARD): https://apsard.org/ 
+305: [normal] Attention Deficit Disorder Association (ADDA): https://add.org/ 
+307: [normal] Children and Adults with Attention-Deficit Hyperactivity Disorder (CHADD): https://chadd.org/ 
+309: [Heading 4] Other Neurodivergent Identities
+311: [normal] American Association for Intellectual and Developmental Disabilities: https://www.aaidd.org/home 
+313: [normal] Dyspraxia Foundation USA: https://dyspraxiausa.org/ 
+315: [normal] International Dyslexia Association: https://dyslexiaida.org/ 
+317: [normal] Made By Dyslexia: https://www.madebydyslexia.org/ 
+319: [normal] STAR Institute for Sensory Processing: https://sensoryhealth.org/ 
+321: [normal] The American Speech-Language-Hearing Association (ASHA): https://www.asha.org/ 
+323: [normal] The Non-Verbal Learning Disorder (LVLD) Project: https://nvld.org/ 
+325: [normal] Tourette Association of America: https://tourette.org/ 
+327: [normal] World Dyslexia Foundation: https://worlddyslexiafoundation.info/ 
+329: [Heading 3] Facebook Groups:
+331: [Heading 4] General Neurodiversity/Disability 
+333: [normal] Everything Neurodiversity
+https://www.facebook.com/people/Everything-Neurodiversity/61573824209318/# 
+335: [normal] Feral Neurodivergent Raging Meme Posting: https://www.facebook.com/groups/feralneurodivergentragingmemeposting/ 
+337: [normal] Global Neurodivergent Community: https://www.facebook.com/groups/globalneurodivergentcommunity/ 
+339: [normal] Happy Neurodivergent Life: https://www.facebook.com/groups/happyneurodivergentlife/ 
+341: [normal] Neurodivergent Adulting: https://www.facebook.com/groups/1019372002006210/ 
+343: [normal] Neurodivergent Adults: https://www.facebook.com/groups/599424792272220/
+345: [normal] Neurodivergent Memes & Camaraderie: https://www.facebook.com/groups/1478274849432790/ 
+347: [normal] Neurodivergent Memes, Jokes, Hacks & Blogs: https://www.facebook.com/groups/neurodivergentmemes/ 
+349: [normal] Tell Me You’re Neurodivergent Without Telling Me You’re Neurodivergent: https://www.facebook.com/groups/tmyndwtmynd/ 
+351: [Heading 4] Autism/ADHD (AuDHD)-Specific: 
+353: [normal] Adult ADHD/ADD Support Group: https://www.facebook.com/groups/adultadhdsupport/ 
+355: [normal] AuDHD Adults: https://m.facebook.com/groups/982380406542493/?ref=share&mibextid=wwXIfr
+357: [normal] AuDHD Adults Support & Advice Group: https://www.facebook.com/groups/1923213938571582/ 
+359: [normal] AuDHD and Neurodivergent Support Community: https://www.facebook.com/groups/audhdsupport/ 
+361: [normal] Autistic Adults with ADHD: https://www.facebook.com/groups/autisticadultswithadhd/ 
+363: [normal] Unmasking AuDHD Her: https://www.facebook.com/groups/1042448020420687/ 
+365: [Heading 4] Autism-Specific 
+367: [normal] Actually Autistic Adults: https://www.facebook.com/groups/actuallyautisticadults/ 
+369: [normal] Adult Autism Community: https://www.facebook.com/groups/245941210308822/
+371: [normal] Adulting On The Spectrum: https://www.facebook.com/groups/adultingonthespectrum/ 
+373: [normal] Adults Living with High Functioning Autism: https://www.facebook.com/groups/618088716830978/ 
+375: [normal] Adults Living with Level One Autism: https://www.facebook.com/groups/420914814744633/ 
+377: [normal] Adults with Aspergers and High-Functioning Autism - Support Group: https://www.facebook.com/lifecoachautism/ 
+379: [normal] Autism Acceptance: https://www.facebook.com/groups/autismacceptance/ 
+381: [normal] Autistic and Unapologetic: https://www.facebook.com/AutisticandUnapologetic/ 
+383: [normal] Autistic Comedy: https://www.facebook.com/groups/autisticcomedy01/ 
+385: [normal] Asking Autistics
+https://www.facebook.com/groups/askingautistics/
+387: [normal] Asking Autistics About Helping Autistics: https://www.facebook.com/helpingautisticspage/ 
+389: [normal] Autism Inclusivity: https://www.facebook.com/groups/autisminclusivity/ 
+391: [normal] Autistic Not Weird: https://www.facebook.com/autisticnotweird/ 
+393: [normal] Autisticality: https://www.facebook.com/Autisticality/ 
+
+394: [normal] Autistics Worldwide: https://www.facebook.com/groups/autisticsworldwide/ 
+396: [normal] High Functioning Adults with Asperger Syndrome: https://www.facebook.com/lifecoachautism/ 
+398: [normal] Embrace Autism Community: https://www.facebook.com/groups/867532560256848/ 
+400: [Heading 4] ADHD-Specific
+402: [normal] ADHD Adults - Learning to Live with ADHD: https://www.facebook.com/groups/212939948829858/ 
+404: [normal] ADHD Adults Support & Advice Group: https://www.facebook.com/groups/1923213938571582/
+406: [normal] ADHD Diagnosed in Adulthood: https://www.facebook.com/groups/990566614768798/ 
+408: [normal] ADDitude - ADHD Support Group for Adults: https://www.facebook.com/groups/additudemag/ 
+410: [normal] Adult ADHD Support Group: https://www.facebook.com/AdultADHDGroup/ 
+412: [normal] Adults with ADHD: https://www.facebook.com/groups/596779167010533/ 
+414: [Heading 4] Other Neurodivergent Identities
+416: [normal] Adult Dyslexia support group: https://m.facebook.com/groups/1748281322148784/?ref=share&mibextid=wwXIfr 
+418: [normal] Adults with Dyslexia: https://m.facebook.com/groups/622702841182286/?ref=share&mibextid=wwXIfr
+420: [normal] Adults with Tourette Syndrome Group: https://m.facebook.com/groups/AdultswithTSsupport/?ref=share&mibextid=wwXIfr
+422: [normal] Auditory Processing Disorder (APD): https://m.facebook.com/groups/122185968465/?ref=share&mibextid=wwXIfr
+424: [normal] Dyscalculia: https://m.facebook.com/groups/dyscalculia/?ref=share&mibextid=wwXIfr 
+426: [normal] Sensory Processing Disorder Adult Support: https://m.facebook.com/groups/SPDAdultSupport/?ref=share&mibextid=wwXIfr 
+428: [normal] Tourette Syndrome Support Group: https://m.facebook.com/groups/tourettessyndromesupport/?ref=share&mibextid=wwXIfr 
+430: [Heading 3] Subreddits:
+432: [Heading 4] General Neurodiversity/Disability 
+434: [normal] r/aacslp – AAC SLP – https://www.reddit.com/r/aacslp
+436: [normal] r/ableism – Ableism – https://www.reddit.com/r/ableism
+438: [normal] r/accessibility – Accessibility – https://www.reddit.com/r/accessibility
+440: [normal] r/AreTheNTsOkay – Are The NTs Okay – https://www.reddit.com/r/AreTheNTsOkay
+442: [normal] r/asknt – Ask NT – https://www.reddit.com/r/asknt
+444: [normal] r/assistivetechnology – Assistive Technology – https://www.reddit.com/r/assistivetechnology
+446: [normal] r/learningdisabilities – Learning Disabilities – https://www.reddit.com/r/learningdisabilities
+448: [normal] r/NDCouples – ND Couples – https://www.reddit.com/r/NDCouples
+450: [normal] r/ndpositivity – ND Positivity – https://www.reddit.com/r/ndpositivity
+452: [normal] r/neurodivergent – Neurodivergent – https://www.reddit.com/r/Neurodivergent
+454: [normal] r/neurodiversity – Neurodiversity – https://www.reddit.com/r/neurodiversity
+456: [normal] r/neurolationships – Neurolationships – https://www.reddit.com/r/neurolationships
+458: [Heading 4] Autism/ADHD (AuDHD)-Specific
+460: [Heading 4] r/audhd – AuDHD – https://www.reddit.com/r/audhd 
+462: [normal] r/audhdmemes – AuDHD Memes – https://www.reddit.com/r/audhdmemes 
+464: [normal] r/AutisticWithADHD – Autistic With ADHD – https://www.reddit.com/r/AutisticWithADHD
+466: [Heading 4] Autism-Specific
+468: [normal] r/adultautism – Adult Autism – https://www.reddit.com/r/adultautism
+470: [normal] r/aspergers – Aspergers – https://www.reddit.com/r/aspergers
+472: [normal] r/aspiememes – Aspie Memes – https://www.reddit.com/r/aspiememes
+474: [normal] r/aspiepositivity – Aspie Positivity – https://www.reddit.com/r/aspiepositivity
+476: [normal] r/askautism – Ask Autism – https://www.reddit.com/r/askautism
+478: [normal] r/autism – Autism – https://www.reddit.com/r/autism
+480: [normal] r/autismafterdark – Autism After Dark – https://www.reddit.com/r/autismafterdark
+482: [normal] r/autismcertified – Autism Certified – https://www.reddit.com/r/autismcertified
+484: [normal] r/autismcore – Autism Core – https://www.reddit.com/r/autismcore
+486: [normal] r/autismlevel2and3 – Autism Level 2 and 3 – https://www.reddit.com/r/autismlevel2and3
+488: [normal] r/autismmemes – Autism Memes – https://www.reddit.com/r/autismmemes
+490: [normal] r/AutismPride – Autism Pride – https://www.reddit.com/r/AutismPride
+492: [normal] r/AutismTraumaSurvivors – Autism Trauma Survivors – https://www.reddit.com/r/AutismTraumaSurvivors
+494: [normal] r/AutismTranslated – Autism Translated – https://www.reddit.com/r/AutismTranslated
+496: [normal] r/artisticspectrum – Artistic Spectrum – https://www.reddit.com/r/artisticspectrum
+498: [normal] r/AutisticAdults – Autistic Adults – https://www.reddit.com/r/AutisticAdults
+500: [normal] r/AutisticCreatives – Autistic Creatives – https://www.reddit.com/r/AutisticCreatives
+502: [normal] r/autisticdatingtips – Autistic Dating Tips – https://www.reddit.com/r/autisticdatingtips
+504: [normal] r/autisticpeeps – Autistic Peeps – https://www.reddit.com/r/autisticpeeps
+506: [normal] r/AutisticPride – Autistic Pride – https://www.reddit.com/r/AutisticPride
+508: [normal] r/Autistic_safe_space – Autistic Safe Space – https://www.reddit.com/r/Autistic_safe_space
+510: [normal] r/ChaoticEvilAutism – Chaotic Evil Autism – https://www.reddit.com/r/ChaoticEvilAutism
+512: [normal] r/DisabledAutistics – Disabled Autistics – https://www.reddit.com/r/DisabledAutistics
+514: [normal] r/evilautism – Evil Autism – https://www.reddit.com/r/evilautism
+516: [normal] r/highsupportneedautism – High Support Need Autism – https://www.reddit.com/r/highsupportneedautism
+518: [normal] r/LateDiagnosedAutistic – Late Diagnosed Autistic – https://www.reddit.com/r/LateDiagnosedAutistic
+520: [normal] r/PDAAutism – PDA Autism – https://www.reddit.com/r/PDAAutism
+522: [normal] r/SpicyAutism – Spicy Autism – https://www.reddit.com/r/SpicyAutism
+524: [normal] r/spectrumwithattitude – Spectrum With Attitude – https://www.reddit.com/r/spectrumwithattitude
+526: [normal] r/unhingedautism – Unhinged Autism – https://www.reddit.com/r/unhingedautism
+528: [Heading 4] ADHD-Specific
+530: [normal] r/ADHD – ADHD – https://www.reddit.com/r/ADHD
+532: [normal] r/adhd_anxiety – ADHD Anxiety – https://www.reddit.com/r/adhd_anxiety
+534: [normal] r/adhd_college – ADHD College – https://www.reddit.com/r/adhd_college
+536: [normal] r/ADHD_lpt – ADHD Life Pro Tips – https://www.reddit.com/r/ADHD_lpt
+538: [normal] r/adhdmeme – ADHD Meme – https://www.reddit.com/r/adhdmeme
+540: [normal] r/adhdmemes – ADHD Memes – https://www.reddit.com/r/adhdmemes
+542: [normal] r/ADHDers – ADHDers – https://www.reddit.com/r/ADHDers
+544: [normal] r/ADHDthriving: https://www.reddit.com/r/ADHDthriving/ 
+546: [normal] r/AdultADHDSupportGroup – Adult ADHD Support Group – https://www.reddit.com/r/AdultADHDSupportGroup
+548: [normal] r/latediagnosisadhd – Late Diagnosis ADHD – https://www.reddit.com/r/latediagnosisadhd
+550: [Heading 4] Other Neurodivergent Identities
+552: [normal] r/apraxia – Apraxia – https://www.reddit.com/r/apraxia
+554: [normal] r/audiprocdisorder – Auditory Processing Disorder – https://www.reddit.com/r/audiprocdisorder
+556: [normal] r/dyscalculia – Dyscalculia – https://www.reddit.com/r/dyscalculia
+558: [normal] r/dysgraphia – Dysgraphia – https://www.reddit.com/r/dysgraphia
+560: [normal] r/dyslexia – Dyslexia – https://www.reddit.com/r/dyslexia
+562: [normal] r/dyspraxia – Dyspraxia – https://www.reddit.com/r/dyspraxia
+564: [normal] r/ehlersdanlos – Ehlers Danlos – https://www.reddit.com/r/ehlersdanlos
+566: [normal] r/hyperlexia – Hyperlexia – https://www.reddit.com/r/hyperlexia
+568: [normal] r/selectivemutism – Selective Mutism – https://www.reddit.com/r/selectivemutism
+570: [normal] r/SPD – Sensory Processing Disorder – https://www.reddit.com/r/SPD
+572: [normal] r/tourettes – Tourettes – https://www.reddit.com/r/tourettes
+574: [Heading 3] Intersectional Spaces:
+576: [Heading 4] BIPOC
+577: [normal] Autastic: https://www.autastic.com
+578: [normal] r/autistic_bipoc – Autistic BIPOC – https://www.reddit.com/r/autistic_bipoc
+580: [normal] Autistic Black, Brown, Indigenous, Asian, & Mixed-Race People of Color: https://www.facebook.com/groups/autisticpoc/ 
+582: [normal] Autistic People of Color Fund – https://autismandrace.com/autistic-people-of-color-fund/
+584: [normal] Autism in Black: https://www.autisminblack.org/ 
+586: [normal] Feral Neurodivergent BIPOC Posting: https://www.facebook.com/groups/feralneurodivergentragingmemeposting/posts/1222045739828902/
+588: [normal] Neurodivergent Black People: https://m.facebook.com/groups/3463012850674893/?ref=share&mibextid=wwXIfr 
+590: [normal] Neurodivergent Black Women: https://www.facebook.com/groups/ndblackwomen/ 
+592: [normal] Queer Neurodivergent Black Women: https://www.facebook.com/groups/queerneurodivergentblackwomen/ 
+594: [normal] Sistas with ADHD – Black Women & ADHD: https://www.facebook.com/groups/sistaswithadhd/ 
+596: [normal] The Color of Autism Foundation: https://thecolorofautism.org/ 
+598: [Heading 4] Jewish
+600: [normal] Autistic Jews: https://m.facebook.com/groups/2634157746875431/?ref=share&mibextid=wwXIfr 
+602: [normal] Jewish Autism Network: https://www.jewishautismnetwork.com/ 
+604: [normal] Neurodivergent Jews: https://www.facebook.com/groups/2232413986863790/ 
+606: [normal] Neurodiverse Jewish Community: https://www.facebook.com/groups/966363114175752/ 
+608: [Heading 4] LGBTQ+
+610: [normal] Feral Neurodivergent Raging Queer Posting: https://www.facebook.com/groups/feralneurodivergentragingqueerposting/ 
+612: [normal] r/BisexualswithADHD – Bisexuals with ADHD – https://www.reddit.com/r/BisexualswithADHD
+614: [normal] Disabled, Queer and Fabulous!: https://www.facebook.com/groups/669429897040773/ 
+616: [normal] r/lgbtaspies – LGBT Aspies – https://www.reddit.com/r/lgbtaspies
+618: [normal] r/LGBTaspies – LGBT Aspies – https://www.reddit.com/r/LGBTaspies
+620: [normal] r/transpies – Transpies – https://www.reddit.com/r/transpies
+622: [normal] Rainbow Autistic Friends: https://rainbowautisticfriends.org/ 
+624: [Heading 4] Women/Assigned Female At Birth (AFAB)
+626: [normal] r/adhdwomen – ADHD Women – https://www.reddit.com/r/adhdwomen
+628: [normal] r/audhdwomen – AuDHD Women – https://www.reddit.com/r/audhdwomen
+630: [normal] r/aspergirls – Aspergirls – https://www.reddit.com/r/aspergirls
+632: [normal] Autistic/ADHD Burnout & Late Diagnosed Women and Femme Support Group: https://www.facebook.com/groups/autisticadhdburnoutlatediagnosedwomenandf/posts/1157726729550458/ 
+634: [normal] Autistic Girls Network – https://autisticgirlsnetwork.org/
+636: [normal] r/AutisticLadies – Autistic Ladies – https://www.reddit.com/r/AutisticLadies
+638: [normal] Autistic Women and Nonbinary Network (AWNN): https://awnnetwork.org/ 
+640: [normal] Autistic Women+ Living Authentically: https://www.facebook.com/groups/womenwithautismauthentically/ 
+642: [normal] Autistic Women Support Group | LGBTQ+ Inclusive | Safe Space: https://www.facebook.com/groups/autisticwomensupport/ 
+644: [normal] r/autisminwomen – Autism in Women – https://www.reddit.com/r/autisminwomen
+646: [normal] r/AutisminWomen – Autism in Women – https://www.reddit.com/r/AutisminWomen
+648: [normal] Late & Self Diagnosed Neurodivergent Women’s Community: https://www.facebook.com/groups/1401328254916219/
+650: [normal] Late Diagnosed Women with ADHD Support Group: https://www.facebook.com/groups/9044124412331282/
+652: [normal] Late-Diagnosed Neurodivergent Women Support Group: https://m.facebook.com/groups/461362136916109/?ref=share&mibextid=wwXIfr
+654: [normal] Late-diagnosed Autistic Women & AFABs: https://www.facebook.com/groups/latediagnosedautisticwomen/ 
+656: [normal] r/TwoXADHD – TwoX ADHD – https://www.reddit.com/r/TwoXADHD
+658: [normal] Women with Autism / Autistic Women and Girls: https://www.facebook.com/groups/352290105213579/ 
+660: [Heading 3] Substance Use/Addiction Recovery Groups: 
+662: [Heading 4] General
+664: [normal] Alcoholics Anonymous: https://aa-intergroup.org/meetings/ 
+666: [normal] Chemically Dependent Anonymous https://www.cdaweb.org/meetings
+668: [normal] Cocaine Anonymous: https://ca-online.org/ and https://ca.org/meetings/online-independent-meetings/ 
+670: [normal] Dual Recovery Anonymous (for those with a substance use disorder and another co-occurring mental health disorder): https://draonline.org/meetings/ 
+672: [normal] Crystal Meth Anonymous: https://www.crystalmeth.org/meetings/ 
+674: [normal] Life Ring Secular Recovery (does not require you to rely on a higher power): https://lifering.org/meeting-menu/ 
+676: [normal] Marijuana Anonymous: https://marijuana-anonymous.org/find-a-meeting/ 
+678: [normal] Narcotics Anonymous: https://na.org/meetingsearch/ 
+680: [normal] Nicotine Anonymous: https://nicotine-anonymous.org/find-a-meeting/ 
+682: [normal] Pills Anonymous: https://www.pillsanonymous.org/find-a-virtual-meeting 
+684: [normal] SMART Recovery (non-12-step): https://smartrecovery.org/meeting 
+686: [Heading 4] Neurodivergent-Specific:
+688: [normal] ADHD/Substance Use Disorder Peer-led Support Group: https://caddac.ca/programs-events/monday-adhd-sud-peer-led-support-group/?utm_source=chatgpt.com 
+690: [normal] Autism And AA Meeting: https://aa-intergroup.org/meetings/autism-and-aa/ 
+692: [normal] Autism Friendly AA Meeting: https://aa-intergroup.org/meetings/autism-friendly-aa/ 
+694: [normal] Neurodivergents in Recovery Meeting: https://coda.org/meeting/neurodivergents-in-recovery/
+696: [normal] *Note: There are ADHDers who also attend the Autism And AA/Autism Friendly AA Meetings!
+698: [Heading 1] Crisis Support
+700: [normal] If you feel unsafe and overwhelmed, or are struggling to cope, you do not have to face it alone. The resources below can help you get mental health support (several of which are available 24/7), connect with trained counselors, and access information related to mental health concerns. 
+702: [normal] Neurodivergent people may be in particular need of these resources. Research indicates that autistic people6,8 and ADHDers2,10 have high rates of co-occurring mental health disorders. In addition, autistic people4,5,7 and ADHDers1,3,9 have significantly higher suicide risk than the general population. Accessing crisis and helpline resources can provide immediate support, guidance, and connection to understanding communities.
+704: [Heading 3] Immediate Danger:
+706: [normal] Immediate danger means there is a serious and urgent risk of life-threatening harm happening now or very soon. Examples include a suicide attempt or active plan to end your life, overdose, severe injury or uncontrolled bleeding, chest pain or difficulty breathing, loss of consciousness, or experiencing hallucinations and/or delusions commanding to harm self or others. 
+708: [normal] Call 911 (U.S. emergency line) or go to the emergency room
+710: [Heading 3] Crisis Support Lines: 
+712: [normal] A crisis is when you feel unsafe, unable to cope, or at risk of harm but not in immediate danger, for example, suicidal thoughts, urges to engage in non-life-threatening self-harm, intense anxiety, or meltdown. Contacting a crisis line connects you with a trained counselor who listens, asks about safety, and helps you stabilize; emergency services are involved only if there is immediate danger and steps cannot be taken for you to stay safe.
+714: [normal] 988 Suicide and Crisis LifeLine: call or text 988
+716: [normal] LGBT National Hotline: 888-843-4564 
+718: [normal] National Sexual Assault Hotline: call 1-800-656-4673 or text HOPE to 64673 chat at RAINN.org/hotline 
+720: [normal] SAGE LGBTQ+ Elder Hotline: 877-360-5428 
+722: [normal] SAMHSA National HelpLine (substance use crisis support): 1-800-662-4357
+724: [normal] The Trevor Project (LGBTQ+ youth up to age 25): call 1-866-488-7386 or text Text START to 678678 or chat at thetrevorproject.org 
+726: [normal] Trans LifeLine: 1-877-565-8860 
+728: [normal] Veterans Crisis Line: Call 988 and then press 1; text 838255, or chat online at https://www.veteranscrisisline.net/get-help-now/chat/  
+730: [Heading 3] HelpLines:
+732: [normal] HelpLines provide support, information, and referrals for specific needs or conditions. They connect you with trained staff who can guide you, answer questions, and help you access resources, even if you’re not in immediate danger or in a crisis.
+734: [normal] Autism Society National HelpLine: 1-800-328-8476
+736: [normal] California Department of Developmental Services HelpLine: 833-815-2337 
+738: [normal] Children and Adults with Attention-Deficit/Hyperactivity Disorder Specialist Line: 866-200-8098
+740: [normal] Diabulimia Helpline: 1-425-985-3635
+742: [normal] Friendship Line (for people who just want to talk): 888-670-1360 
+744: [normal] National Alliance for Eating Disorders HelpLine: 1-866-662-1235
+746: [normal] National Alliance on Mental Illness (NAMI) HelpLine (general mental health support): 1-800-950-6264
+748: [normal] National Association of Anorexia Nervosa and Associated Disorders: 1-888-375-7767
+750: [normal] Neurodivergent Friends: 850-938-3233
+752: [normal] References:
+754: [normal] [1] Balazs, J., & Kereszteny, A. (2017). Attention-deficit/hyperactivity disorder and suicide: A 
+755: [normal] systematic review. World Journal of Psychiatry, 7(1), 44. 
+756: [normal] https://doi.org/10.5498/wjp.v7.i1.44
+758: [normal] [2] Choi, W.-S., Woo, Y. S., Wang, S.-M., Lim, H. K., & Bahk, W.-M. (2022). The prevalence of 
+759: [normal] psychiatric comorbidities in adult ADHD compared with non-ADHD populations: A 
+760: [normal] systematic literature review. PLOS ONE, 17(11), e0277175. 
+761: [normal] https://doi.org/10.1371/journal.pone.0277175
+763: [normal] [3] Furczyk, K., & Thome, J. (2014). Adult ADHD and suicide. ADHD Attention Deficit and 
+764: [normal] Hyperactivity Disorders, 6(3), 153–158. https://doi.org/10.1007/s12402-014-0150-1
+766: [normal] [4] Hand, B. N., Benevides, T. W., & Carretta, H. J. (2020). Suicidal ideation and 
+767: [normal] self-inflicted injury in medicare enrolled autistic adults with and without 
+768: [normal] co-occurring intellectual disability. Journal of Autism and Developmental 
+769: [normal] Disorders, 50(10), 3489-3495. https://doi.org/10.1007/s10803-019-04345-x
+771: [normal] [5] Hedley, D., & Uljarević, M. (2018). Systematic review of suicide in autism 
+772: [normal] spectrum disorder: Current trends and implications. Current Developmental 
+773: [normal] Disorders Reports, 5(1), 65-76. https://doi.org/10.1007/s40474-018-0133-6
+775: [normal] [6] Houghton, R., Ong, R. C., & Bolognani, F. (2017). Psychiatric comorbidities and use 
+776: [normal] of psychotropic medications in people with autism spectrum disorder in the 
+777: [normal] United States. Autism Research, 10(12), 2037-2047. 
+778: [normal] https://doi.org/10.1002/aur.1848
+780: [normal] [7] Kõlves, K., Fitzgerald, C., Nordentoft, M., Wood, S. J., & Erlangsen, A. (2021). 
+781: [normal] Assessment of suicidal behaviors among individuals with autism spectrum 
+782: [normal] disorder in Denmark. JAMA Network Open, 4(1), e2033565. 
+783: [normal] https://doi.org/10.1001/jamanetworkopen.2020.33565
+785: [normal] [8] Lai, M.-C., Kassee, C., Besney, R., Bonato, S., Hull, L., Mandy, W., Szatmari, P., & Ameis, 
+786: [normal] S. H. (2019). Prevalence of co-occurring mental health diagnoses in the autism 
+787: [normal] population: a systematic review and meta-analysis. The Lancet Psychiatry, 6(10), 
+788: [normal] 819-829. https://doi.org/10.1016/s2215-0366(19)30289-5
+790: [normal] [9] Oh, Y., Kim, Y., & Ryu, V. (2024). Heightened suicidal risk in ADHD and subthreshold 
+791: [normal] ADHD: Understanding the role of psychiatric comorbidities. Asian Journal of Psychiatry, 
+792: [normal] 102, 104277. https://doi.org/10.1016/j.ajp.2024.104277
+794: [normal] [10] Pehlivanidis, A., Papanikolaou, K., Mantas, V., Kalantzi, E., Korobili, K., Xenaki, L.-A., 
+795: [normal] Vassiliou, G., & Papageorgiou, C. (2020). Lifetime co-occurring psychiatric disorders in 
+796: [normal] newly diagnosed adults with attention deficit hyperactivity disorder (ADHD) or/and 
+797: [normal] autism spectrum disorder (ASD). BMC Psychiatry, 20(1). 
+798: [normal] https://doi.org/10.1186/s12888-020-02828-1
+800: [Heading 1] Planning and Organizational 
+802: [normal] When a planning or organizational tool feels confusing or overwhelming to use, it becomes harder to start and easier to avoid. A lot of the templates available online are packed with extra tabs, complicated formulas, and detailed systems that can feel like too much, especially for those navigating executive dysfunction. These templates were created to feel more clear, practical, and approachable. The goal is to offer structure that supports you, not something else to figure out.
+804: [normal] Please note that the linked documents cannot be edited directly. To complete your own version, in each file you can click File → Make a copy to create an editable copy in your Google Drive. You may also click File → Download to save it in your preferred format (e.g., PDF or Word document), or use the printer icon (or Ctrl+P) to print a hard copy. 
+806: [Heading 3] To-Do List Template: 
+808: [normal] This is an interactive to-do list that updates as you type into it and provides a space to categorize tasks by type and urgency. Some people prefer a simple running list instead of mapping out their entire day hour by hour, especially if their energy shifts throughout the day or they struggle with task initiation.
+810: [normal] https://docs.google.com/spreadsheets/d/1MBg847BqnM9E8RowrczTbCUtPxV8MIY06Ie727ON4ow/edit?usp=sharing 
+812: [Heading 3] Weekly Schedule Template: 
+814: [normal] For those who like to see specific days and times laid out, this weekly schedule provides a block by block view of the week. It can help build consistent routines and create a sense of predictability. This format may work well for visual planners and for anyone who benefits from seeing the whole picture before deciding where tasks fit or how tasks should be ordered in their to-do list.
+816: [normal] https://docs.google.com/spreadsheets/d/19IRkI08H_lEJtkSZTvLvgxEdtFDvoxhlGoYBLpiYs_I/edit?usp=sharing
+818: [Heading 3] Monthly Budgeting Template: 
+820: [normal] Budgeting can feel intimidating when spreadsheets are packed with formulas and endless categories. This template focuses on the essentials so you can clearly see income, main expenses, variable spending, and savings without getting lost in the details. The intention is to make money management feel more doable and easier to take on.
+822: [normal] https://docs.google.com/spreadsheets/d/1FaUKmk-Ph7_z2HleyQgxUH5YkPMjSwcKXUNqN7TISes/edit?usp=sharing 
+824: [Heading 3] Mindful Eating Tracker: 
+826: [normal] This tracker is designed to support eating awareness, specifically about hunger and fullness cues, without focusing on calories or numbers on a scale. It may be helpful for emotional eaters, ADHDers who tend to zone out while eating, people with sensory sensitivities, or those working toward a more intuitive relationship with food. Instead of tracking for control, it encourages building a more connected approach to eating.
+828: [normal] https://docs.google.com/spreadsheets/d/199l0-G91n10kZkRC8oU_IsBio082dQLsJd8HDqUmwew/edit?usp=sharing 
+830: [Heading 1] Strengths
+832: [normal] Understanding and leveraging neurodivergent people’s strengths can support positive outcomes in mental health services, especially when therapeutic approaches are adapted to align with clients’ needs and preferences. Research indicates that many neurodivergent individuals have as much potential to succeed in mental health treatment as their neurotypical peers. For example, one study found that dropout rates after a single session were significantly lower for autistic clients than for non-autistic clients, likely reflecting a preference for structure and stability1. Autistic people also often exhibit strengths that can enhance therapy, including focused and detailed observation, visual memory, recall, reflective self-awareness, the ability to gather and apply in-depth knowledge, innovative thinking, logical problem-solving, determination and persistence, resilience, instinctive acceptance of difference, integrity, and capacity for empathy (even if expressed differently)2-16. 
+834: [normal] Many neurodivergent individuals have made remarkable contributions across fields like science, technology, art, and entertainment. From actors and musicians to scientists and entrepreneurs, their creativity, insight, and dedication have shaped the world in countless ways. Notable examples include Aidan Delbis, Anthony Hopkins, Bella Ramsey, Bill Gates, Cara Delevingne, Courtney Love, David Neeleman, Elon Musk, Emma Watson, Hannah Gadsby, Jerry Seinfeld, Keira Knightley, Michael Phelps, Paris Hilton, Richard Branson, Simone Biles, Solange Knowles, Steve Jobs, Satoshi Tajiri, and Tim Burton. Many historical figures are also suspected to have been neurodivergent, such as Albert Einstein, Charles Darwin, Isaac Newton, Jane Austen, Leonardo da Vinci, Ludwig van Beethoven, Michelangelo, Nikola Tesla, Paul Dirac, Thomas Jefferson, Virginia Woolf, and Wolfgang Mozart. Celebrating neurodivergent people's talents reminds us that different ways of thinking and experiencing the world can fuel innovation and cultural richness. Their accomplishments make us wonder how much we might be missing out on if neurodivergent voices were overlooked or unsupported.
+836: [normal] References
+838: [normal] [1] Anderberg, E., Cox, J. C., Neeley Tass, E. S., Erekson, D. M., Gabrielsen, T. P., Warren, J. S., 
+839: [normal] Cline, J., Petersen, D., & South, M. (2017). Sticking with it: Psychotherapy outcomes for 
+840: [normal] adults with autism spectrum disorder in a university counseling center setting. Autism 
+841: [normal] Research, 10(12), 2048-2055. https://doi.org/10.1002/aur.1843
+843: [normal] [2] Attention Deficit Disorder Association Editorial Team (2026). How to Recognize Your 
+844: [normal] ADHD Strengths & Use Them to Your Advantage - ADDA - Attention Deficit Disorder
+845: [normal] Association. ADDA - Attention Deficit Disorder Association.
+846: [normal]  https://add.org/how-to-recognize-your-adhd-strengths/
+848: [normal] [3] Austin, R., & Pisano, G. (2017). Neurodiversity as a Competitive Advantage. Harvard 
+849: [normal] Business Review, 95(3), 96-103. 
+851: [normal] [4] Authentistic Research Collective (2021). Psychological therapy for autistic adults: A curious
+852: [normal]  approach to making adaptations. Authentistic Research Collective.
+853: [normal] https://www.authentistic.uk/
+855: [normal] [5] Bury, S. M., Hedley, D., Uljarević, M., & Gal, E. (2020). The autism advantage at work: A 
+856: [normal] critical and systematic review of current evidence. Research in Developmental 
+857: [normal] Disabilities, 105(1), 103750. https://doi.org/10.1016/j.ridd.2020.103750
+859: [normal] [6] Carter, E. W., Boehm, T. L., Biggs, E. E., Annandale, N. H., Taylor, C. E., Loock, A. K., & 
+860: [normal] Liu, R. Y. (2015). Known for My Strengths. Research and Practice for Persons with 
+861: [normal] Severe Disabilities, 40(2), 101–119. https://doi.org/10.1177/1540796915592158
+863: [normal] [7] Chow, C., & Cooper, K. (2024). What Are the Lived Experiences of Strengths in Autistic 
+864: [normal] Individuals? A Systematic Review and Thematic Synthesis. Autism in Adulthood. 
+865: [normal] https://doi.org/10.1089/aut.2023.0172
+867: [normal] [8] Cope, R., & Remington, A. (2022). The Strengths and Abilities of Autistic People in the 
+868: [normal] Workplace. Autism in adulthood, 4(1), 22–31. https://doi.org/10.1089/aut.2021.0037
+870: [normal] [9] Donaldson, A. L., Krejcha, K., & McMillin, A. (2017). A Strengths-Based Approach to 
+871: [normal] Autism: Neurodiversity and Partnering With the Autism Community. Perspectives of the 
+872: [normal] ASHA Special Interest Groups, 2(1), 56–68. https://doi.org/10.1044/persp2.sig1.56
+874: [normal] [10] Hargitai, L. D., Emma, Schippers, L. M., Livingston, L. A., Fairchild, G., Shah, P., & 
+875: [normal] Hoogman, M. (2025). The role of psychological strengths in positive life outcomes in 
+876: [normal] adults with ADHD. Psychological Medicine, 55. 
+877: [normal] https://doi.org/10.1017/s0033291725101232
+879: [normal] [11] ‌Lampinen, L. A., Singer, J., Wang, X., VanHook, B., Wilkinson, E., & Bal, V. H. (2025). 
+880: [normal] Self-reported strengths and talents of autistic adults. Autism. 
+881: [normal] https://doi.org/10.1177/13623613251364361
+883: [normal] [12] Lee, E. A. L., Scott, M., Black, M. H., D’Arcy, E., Tan, T., Sheehy, L., Bölte, S., & Girdler, 
+884: [normal] S. (2023). “He Sees his Autism as a Strength, Not a Deficit Now”: A Repeated 
+885: [normal] Cross-Sectional Study Investigating the Impact of Strengths-Based Programs on Autistic 
+886: [normal] Adolescents. Journal of Autism and Developmental Disorders, 54(5). 
+887: [normal] https://doi.org/10.1007/s10803-022-05881-9
+889: [normal] [13] Nordby, E. S., Guribye, F., Nordgreen, T., & Lundervold, A. J. (2023). Silver linings of 
+890: [normal] ADHD: a thematic analysis of adults’ positive experiences with living with ADHD. BMJ
+891: [normal]  Open, 13(10). https://doi.org/10.1136/bmjopen-2023-072052
+893: [normal] [14] Schippers, L. M., Greven, C. U., & Hoogman, M. (2024). Associations between ADHD 
+894: [normal] traits and self-reported strengths in the general population. Comprehensive Psychiatry, 
+895: [normal] 130(1), 152461. https://doi.org/10.1016/j.comppsych.2024.152461
+897: [normal] [15] Teti, M., Cheak-Zamora, N., Lolli, B., & Maurer-Batjer, A. (2016). Reframing Autism: 
+898: [normal] Young Adults With Autism Share Their Strengths Through Photo-Stories. Journal of 
+899: [normal] Pediatric Nursing, 31(6), 619–629. https://doi.org/10.1016/j.pedn.2016.07.002
+901: [normal] [16] Warren, N., Eatchel, B., Kirby, A. V., Diener, M., Wright, C., & D’Astous, V. (2020). 
+902: [normal] Parent-identified strengths of autistic youth. Autism, 25(1), 136236132094555. 
+903: [normal] https://doi.org/10.1177/1362361320945556
+905: [Heading 1] Contact
+907: [normal] [inquiry box for contact that goes to the email lynnette.h.hersh@gmail.com]

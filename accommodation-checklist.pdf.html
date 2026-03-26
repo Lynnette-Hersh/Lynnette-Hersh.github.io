@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accommodation List for Psychotherapy/Mental Health Counseling</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@600;700&display=swap');
+
+    @page {
+      size: letter;
+      margin: 0.5in 0.55in 0.45in 0.55in;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Lato', 'Segoe UI', sans-serif;
+      font-size: 8.2pt;
+      line-height: 1.4;
+      color: #2C3E50;
+      background: white;
+    }
+
+    /* ===== Header ===== */
+    .header {
+      text-align: center;
+      padding-bottom: 6pt;
+      margin-bottom: 6pt;
+      border-bottom: 2pt solid #C5DAE8;
+    }
+    .header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16pt;
+      color: #3A5A7C;
+      font-weight: 700;
+      margin-bottom: 2pt;
+    }
+    .header .byline {
+      font-size: 9pt;
+      color: #5A6B7D;
+    }
+
+    /* ===== Intro text ===== */
+    .intro {
+      font-size: 7.8pt;
+      color: #5A6B7D;
+      line-height: 1.45;
+      margin-bottom: 8pt;
+      text-align: justify;
+    }
+
+    /* ===== Section headers ===== */
+    .section-head {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #3A5A7C;
+      margin-top: 8pt;
+      margin-bottom: 3pt;
+      padding: 2pt 6pt;
+      background: #EDF3F8;
+      border-left: 3pt solid #7BA3C4;
+      border-radius: 0 3pt 3pt 0;
+      page-break-after: avoid;
+    }
+
+    /* ===== Checkbox items ===== */
+    .items {
+      padding: 0;
+      list-style: none;
+    }
+    .items li {
+      padding: 1.2pt 0 1.2pt 14pt;
+      position: relative;
+      line-height: 1.38;
+    }
+    .items li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 3pt;
+      width: 8pt;
+      height: 8pt;
+      border: 1.2pt solid #7BA3C4;
+      border-radius: 1.5pt;
+      background: white;
+    }
+    /* Sub-items (indented) */
+    .items .sub {
+      padding-left: 26pt;
+    }
+    .items .sub::before {
+      left: 14pt;
+    }
+    /* Deep sub-items */
+    .items .sub2 {
+      padding-left: 38pt;
+    }
+    .items .sub2::before {
+      left: 26pt;
+    }
+    /* Fill-in line */
+    .fill {
+      display: inline-block;
+      border-bottom: 0.8pt solid #B0B8C4;
+      min-width: 180pt;
+      height: 10pt;
+      vertical-align: bottom;
+      margin-left: 3pt;
+    }
+    .fill-wide {
+      display: block;
+      border-bottom: 0.8pt solid #B0B8C4;
+      width: 100%;
+      height: 12pt;
+      margin-top: 2pt;
+    }
+
+    /* ===== Two-column layout ===== */
+    .two-col {
+      columns: 2;
+      column-gap: 14pt;
+    }
+    .no-break {
+      break-inside: avoid;
+    }
+
+    /* ===== Footer sections ===== */
+    .other-section {
+      margin-top: 6pt;
+    }
+    .other-lines {
+      border-bottom: 0.8pt solid #B0B8C4;
+      height: 12pt;
+      margin-bottom: 3pt;
+    }
+
+    .feedback {
+      margin-top: 6pt;
+      font-size: 7.5pt;
+      color: #5A6B7D;
+      line-height: 1.4;
+    }
+    .feedback strong { color: #3A5A7C; }
+
+    .ack {
+      margin-top: 4pt;
+      font-size: 7pt;
+      color: #9CA3AF;
+      line-height: 1.4;
+    }
+    .ack strong { color: #7A8B9D; }
+
+    /* Page breaks */
+    .page-break { page-break-before: always; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Accommodation List for Psychotherapy/<br>Mental Health Counseling</h1>
+  <p class="byline">Lynnette Hersh</p>
+</div>
+
+<p class="intro">Below is a list of potential accommodations that may be helpful for autistic people/people with autism in psychotherapy/mental health counseling. I have placed a checkmark beside the accommodations I would like to discuss using in our work together.</p>
+<p class="intro" style="margin-bottom:4pt;">I understand that some accommodations may not be possible. I do not expect that all accommodations will be met immediately or at all in the case of significant structural, insurance, or organizational challenges. This checklist is meant to open a collaborative, ongoing conversation so we can work together to get the most value out of our sessions and create a space that feels safe, accessible, and supportive.</p>
+
+<div class="two-col">
+
+<!-- BETWEEN SESSIONS -->
+<div class="no-break">
+<h2 class="section-head">Between Sessions</h2>
+<ul class="items">
+  <li>Let me know as soon as possible if you will be late to an appointment or need to reschedule</li>
+  <li>Allow me to contact you for scheduling and questions between sessions</li>
+  <li class="sub">I prefer contacting you through email</li>
+  <li class="sub">I prefer contacting you through text</li>
+  <li class="sub">I prefer contacting you through phone call</li>
+  <li>Allow me to choose where our sessions will be</li>
+  <li class="sub">I prefer in-person sessions</li>
+  <li class="sub">I prefer video sessions (e.g., Zoom, Microsoft Teams)</li>
+  <li class="sub">Please use closed captions during video sessions</li>
+  <li class="sub">Please allow me to use a digital note-taking tool (e.g., Otter.ai)</li>
+  <li class="sub">I prefer phone call sessions</li>
+  <li>Provide written information about supports available outside of sessions (e.g., community resources, crisis lines, advocacy/support groups, transportation resources)</li>
+  <li>I am looking for this specific kind of resource: <span class="fill"></span></li>
+  <li>Provide an opportunity for me to provide feedback so we can discuss it next session</li>
+  <li>Work collaboratively with other people supporting me if needed (e.g., family, friend, provider)</li>
+  <li>I would like you to communicate with this person/these people about my care: <span class="fill"></span></li>
+</ul>
+</div>
+
+<!-- AFTER SESSIONS -->
+<div class="no-break">
+<h2 class="section-head">After Sessions</h2>
+<ul class="items">
+  <li>Provide a space to decompress or recharge after sessions or suggest a space to go</li>
+  <li>Provide a written summary of what happened during our session</li>
+  <li class="sub">Also include homework and/or topics to think about for next session</li>
+  <li class="sub">Also include what to expect in our next session (e.g., questions or topics in advance, treatment modalities used and why)</li>
+  <li class="sub">Also include feedback on what to improve on</li>
+  <li class="sub">Also include feedback on what I did well</li>
+</ul>
+</div>
+
+<!-- COMMUNICATION PREFERENCES -->
+<div class="no-break">
+<h2 class="section-head">Communication Preferences</h2>
+<ul class="items">
+  <li>Use clear, direct, plain language (e.g., avoid sarcasm, vague language, figurative speech, or relying on facial expressions/body language)</li>
+  <li>Use more closed-ended questions (yes/no)</li>
+  <li>Use more open-ended questions</li>
+  <li>Allow me to take notes during the session</li>
+  <li>Set aside time in the session for me to communicate any notes I want to share</li>
+  <li>Allow me to respond in ways other than spoken language</li>
+  <li class="sub">Writing</li>
+  <li class="sub">Typing</li>
+  <li class="sub">Pictures</li>
+  <li class="sub">Drawing</li>
+  <li class="sub">AAC Device (e.g., letter/symbol boards, speech generators, communication apps)</li>
+  <li class="sub">Other: <span class="fill"></span></li>
+  <li>Use visual supports (e.g., diagrams, charts) when explaining concepts</li>
+  <li>Provide tools to help identify or label emotions (e.g., emotion wheel, checklists)</li>
+  <li>Provide a visual of time remaining in session</li>
+  <li>Reflect back what I say or explain so I know it is not misinterpreted</li>
+  <li>Understand that I do not make eye contact at all or only sometimes make eye contact</li>
+</ul>
+</div>
+
+<!-- SENSORY & PHYSICAL ENVIRONMENT -->
+<div class="no-break">
+<h2 class="section-head">Sensory &amp; Physical Environment</h2>
+<ul class="items">
+  <li>Provide a sensory-friendly therapy room</li>
+  <li>Noise Accommodations</li>
+  <li class="sub">Silent room or noise-cancelling headphones</li>
+  <li class="sub">Music or white noise in the background</li>
+  <li>Scent Accommodations</li>
+  <li class="sub">Unscented room (e.g., avoid harsh cleaners or strong perfumes)</li>
+  <li class="sub">Scented stimulation (e.g., scented natural oils, scratch and sniff stickers)</li>
+  <li>Lighting Accommodations</li>
+  <li class="sub">Lower levels of lighting (lights dimmed/curtains closed)</li>
+  <li class="sub">Higher levels of lighting (brighter lights/curtains opened)</li>
+  <li>Seating Accommodations</li>
+  <li class="sub">I prefer to sit on a chair/couch</li>
+  <li class="sub">I prefer to sit on a clean floor</li>
+  <li class="sub">I prefer to sit on a ball or cushion</li>
+  <li class="sub">I like to pace/move around</li>
+  <li>Sensory/fidget items (e.g., weighted lap pad/blanket, putty, stress balls, pop fidget)</li>
+  <li>Other: <span class="fill"></span></li>
+  <li>Accept non-harmful stimming or movement (e.g., hand-flapping, rocking)</li>
+  <li>Offer breaks during sessions if needed</li>
+</ul>
+</div>
+
+<!-- SESSION STRUCTURE, PACE & LENGTH -->
+<div class="no-break">
+<h2 class="section-head">Session Structure, Pace &amp; Length</h2>
+<ul class="items">
+  <li>Offer a structured and concrete approach to sessions</li>
+  <li class="sub">Provide a clear outline/agenda of session activities</li>
+  <li class="sub">Provide explicit tracking of progress in treatment (e.g., measuring outcomes with screeners or completion of treatment goals and sharing a chart/written results)</li>
+  <li>Offer a flexible approach to sessions (e.g., discussing information without a particular plan)</li>
+  <li>Adjust pacing if I am overwhelmed or need more time</li>
+  <li>Spend more time getting to know me before focusing heavily on goals</li>
+  <li>Incorporate my hobbies or interests into sessions when appropriate</li>
+  <li class="sub">The interests I would like to include: <span class="fill"></span></li>
+  <li>Allow me to choose between different session lengths</li>
+  <li class="sub">Less than 50 minutes</li>
+  <li class="sub">50&ndash;60 minutes</li>
+  <li class="sub">More than 60 minutes</li>
+  <li>Provide the option to record sessions for personal use (if legal and mutually agreed upon)</li>
+</ul>
+</div>
+
+<!-- AFFIRMING IDENTITY -->
+<div class="no-break">
+<h2 class="section-head">Affirming Identity</h2>
+<ul class="items">
+  <li>Accept my formal autism diagnosis/self-identification and do not try to re-diagnose me</li>
+  <li>Help me explore my autism identity more (e.g., identifying/challenging internalized ableism, minority stress, the neurodiversity movement, how autism affects my day-to-day life)</li>
+  <li>Discuss autism-related strengths (e.g., innovative thought processes, resilience)</li>
+  <li>Use my preferred language when talking about autism</li>
+  <li class="sub">I prefer being referred to as an &ldquo;autistic person&rdquo;</li>
+  <li class="sub">I prefer being referred to as a &ldquo;person with autism&rdquo;</li>
+  <li>Avoid deficit-based language (e.g., &ldquo;comorbid,&rdquo; &ldquo;symptoms,&rdquo; &ldquo;disorder,&rdquo; &ldquo;condition&rdquo;)</li>
+  <li>Avoid discussion of &ldquo;cures&rdquo; and &ldquo;treatments&rdquo; for autism</li>
+  <li>Discuss other intersectional identities (e.g., LGBTQ+, BIPOC, religion, age) and how autism interacts with them</li>
+  <li>Discuss other co-occurring diagnoses I may have (e.g., ADHD, GAD, MDD, medical conditions) and how autism interacts with them</li>
+  <li>Inform me of your current level of knowledge about autism (e.g., autism-specific training, level of exposure to autistic clients)</li>
+  <li>If comfortable disclosing, I would appreciate knowing if you are also autistic/a person with autism or neurodivergent</li>
+</ul>
+</div>
+
+<!-- OTHER PREFERENCES -->
+<div class="no-break">
+  <h2 class="section-head">Other Preferences Not Listed</h2>
+  <div class="other-lines"></div>
+  <div class="other-lines"></div>
+</div>
+
+<!-- FEEDBACK & ACKNOWLEDGMENT -->
+<div class="no-break">
+<div class="feedback">
+  <strong>Feedback:</strong> If you would like to provide feedback on this list, please email Lynnette Hersh at lhersh@alliant.edu. Any feedback is welcome and appreciated!
+</div>
+
+<div class="ack">
+  <strong>Acknowledgment:</strong> This checklist was informed by: <br>1. Hersh, L. (2026). <em>Potential service accommodations for psychotherapy and mental health counseling: insight from autistic adult clients.</em> [Doctoral dissertation, Alliant University]. <br>2. Paynter, J., Sommer, K., &amp; Cook, A. (2025). How can we make therapy better for autistic adults? <em>Autism, 0</em>(0). doi:10.1177/13623613251313569
+</div>
+</div>
+
+</div><!-- end two-col -->
+
+</body>
+</html>

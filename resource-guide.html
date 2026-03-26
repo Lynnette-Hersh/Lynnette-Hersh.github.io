@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neurodivergent Client Resources — Lynnette Hersh</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:wght@500;600;700&display=swap');
+
+    @page {
+      size: letter;
+      margin: 0.75in 0.85in;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Lato', 'Segoe UI', sans-serif;
+      font-size: 10pt;
+      line-height: 1.55;
+      color: #2C3E50;
+    }
+
+    a { color: #3A5A7C; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ===== Cover page ===== */
+    .cover {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      page-break-after: always;
+    }
+    .cover h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 28pt;
+      color: #3A5A7C;
+      margin-bottom: 0.3em;
+      font-weight: 700;
+    }
+    .cover .subtitle {
+      font-size: 14pt;
+      color: #5A6B7D;
+      margin-bottom: 2em;
+    }
+    .cover .author {
+      font-size: 12pt;
+      color: #2C3E50;
+      font-weight: 700;
+    }
+    .cover .date {
+      font-size: 10pt;
+      color: #9CA3AF;
+      margin-top: 0.5em;
+    }
+
+    /* ===== TOC ===== */
+    .toc {
+      page-break-after: always;
+    }
+    .toc h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18pt;
+      color: #3A5A7C;
+      margin-bottom: 0.8em;
+      padding-bottom: 0.3em;
+      border-bottom: 2px solid #C5DAE8;
+    }
+    .toc ul {
+      list-style: none;
+      padding: 0;
+    }
+    .toc > ul > li {
+      margin-bottom: 0.5em;
+    }
+    .toc > ul > li > a {
+      font-weight: 700;
+      font-size: 11pt;
+      color: #3A5A7C;
+    }
+    .toc ul ul {
+      padding-left: 1.2em;
+      margin-top: 0.15em;
+    }
+    .toc ul ul li {
+      margin-bottom: 0.15em;
+    }
+    .toc ul ul a {
+      font-weight: 400;
+      font-size: 10pt;
+      color: #5A6B7D;
+    }
+    .toc ul ul ul {
+      padding-left: 1.2em;
+    }
+    .toc ul ul ul a {
+      font-size: 9.5pt;
+      color: #7A8B9D;
+    }
+
+    /* ===== Section headings ===== */
+    h2.section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18pt;
+      color: #3A5A7C;
+      margin-top: 0.5em;
+      margin-bottom: 0.5em;
+      padding-bottom: 0.25em;
+      border-bottom: 2px solid #C5DAE8;
+      page-break-after: avoid;
+    }
+
+    h3.sub-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13pt;
+      color: #3A5A7C;
+      margin-top: 1em;
+      margin-bottom: 0.4em;
+      page-break-after: avoid;
+    }
+
+    h4.cat-title {
+      font-family: 'Lato', sans-serif;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #2C4A6E;
+      margin-top: 0.8em;
+      margin-bottom: 0.25em;
+      page-break-after: avoid;
+    }
+
+    /* ===== Content ===== */
+    p { margin-bottom: 0.6em; }
+
+    .intro-text {
+      font-size: 10pt;
+      color: #5A6B7D;
+      margin-bottom: 0.8em;
+      line-height: 1.6;
+    }
+
+    .disclaimer-box {
+      background: #F3E8E4;
+      border-radius: 6px;
+      padding: 0.6em 0.8em;
+      margin-bottom: 1em;
+      font-size: 9.5pt;
+      color: #5A6B7D;
+      line-height: 1.55;
+    }
+
+    .resource-list {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 0.6em;
+    }
+    .resource-list li {
+      padding: 0.15em 0;
+      padding-left: 0.8em;
+      text-indent: -0.8em;
+      font-size: 9.5pt;
+      line-height: 1.45;
+    }
+    .resource-list li::before {
+      content: "•";
+      color: #7BA3C4;
+      font-weight: bold;
+      margin-right: 0.4em;
+    }
+
+    /* Crisis section */
+    .crisis-box {
+      border-left: 3px solid #7BA3C4;
+      background: #F9FAFB;
+      padding: 0.5em 0.8em;
+      border-radius: 4px;
+      margin-bottom: 0.8em;
+      page-break-inside: avoid;
+    }
+    .crisis-box.urgent {
+      border-left-color: #E57373;
+      background: #FFF5F5;
+    }
+    .crisis-item {
+      padding: 0.2em 0;
+      font-size: 9.5pt;
+    }
+    .crisis-name { font-weight: 700; }
+    .crisis-contact { color: #3A5A7C; }
+
+    /* Template cards */
+    .template-item {
+      background: #F9FAFB;
+      border: 1px solid #E5E7EB;
+      border-radius: 6px;
+      padding: 0.5em 0.8em;
+      margin-bottom: 0.6em;
+      page-break-inside: avoid;
+    }
+    .template-item h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 11pt;
+      color: #3A5A7C;
+      margin-bottom: 0.2em;
+    }
+    .template-item p {
+      font-size: 9.5pt;
+      color: #5A6B7D;
+      margin-bottom: 0.3em;
+    }
+    .template-item a.tpl-link {
+      display: inline-block;
+      font-size: 9pt;
+      font-weight: 600;
+      color: #3A5A7C;
+    }
+
+    .note {
+      font-style: italic;
+      font-size: 9pt;
+      color: #5A6B7D;
+    }
+
+    .page-break { page-break-before: always; }
+
+    /* Footer text */
+    .footer-note {
+      margin-top: 2em;
+      padding-top: 0.5em;
+      border-top: 1px solid #E5E7EB;
+      font-size: 8.5pt;
+      color: #9CA3AF;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== COVER ==================== -->
+<div class="cover">
+  <h1>Resources for<br>Neurodivergent Clients</h1>
+  <p class="subtitle">Advocacy, Community, Crisis Support &amp; Planning</p>
+  <p class="author">Lynnette Hersh</p>
+  <p class="date">2026</p>
+</div>
+
+<!-- ==================== TABLE OF CONTENTS ==================== -->
+<div class="toc">
+  <h2>Table of Contents</h2>
+  <ul>
+    <li><a href="#advocacy">1. Advocacy and Community</a>
+      <ul>
+        <li><a href="#disclaimer">1.1 Disclaimer</a></li>
+        <li><a href="#global-advocacy">1.2 Global Advocacy Resources</a>
+          <ul>
+            <li><a href="#ga-general">General Neurodiversity/Disability</a></li>
+            <li><a href="#ga-autism">Autism-Specific</a></li>
+            <li><a href="#ga-adhd">ADHD-Specific</a></li>
+            <li><a href="#ga-other">Other Neurodivergent Identities</a></li>
+          </ul>
+        </li>
+        <li><a href="#facebook">1.3 Facebook Groups</a>
+          <ul>
+            <li><a href="#fb-general">General Neurodiversity/Disability</a></li>
+            <li><a href="#fb-audhd">Autism/ADHD (AuDHD)-Specific</a></li>
+            <li><a href="#fb-autism">Autism-Specific</a></li>
+            <li><a href="#fb-adhd">ADHD-Specific</a></li>
+            <li><a href="#fb-other">Other Neurodivergent Identities</a></li>
+          </ul>
+        </li>
+        <li><a href="#subreddits">1.4 Subreddits</a>
+          <ul>
+            <li><a href="#sr-general">General Neurodiversity/Disability</a></li>
+            <li><a href="#sr-audhd">Autism/ADHD (AuDHD)-Specific</a></li>
+            <li><a href="#sr-autism">Autism-Specific</a></li>
+            <li><a href="#sr-adhd">ADHD-Specific</a></li>
+            <li><a href="#sr-other">Other Neurodivergent Identities</a></li>
+          </ul>
+        </li>
+        <li><a href="#intersectional">1.5 Intersectional Spaces</a>
+          <ul>
+            <li><a href="#is-bipoc">BIPOC</a></li>
+            <li><a href="#is-jewish">Jewish</a></li>
+            <li><a href="#is-lgbtq">LGBTQ+</a></li>
+            <li><a href="#is-women">Women/Assigned Female At Birth (AFAB)</a></li>
+          </ul>
+        </li>
+        <li><a href="#substance">1.6 Substance Use/Addiction Recovery Groups</a>
+          <ul>
+            <li><a href="#su-general">General</a></li>
+            <li><a href="#su-nd">Neurodivergent-Specific</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><a href="#crisis">2. Crisis Support</a>
+      <ul>
+        <li><a href="#crisis-danger">Immediate Danger</a></li>
+        <li><a href="#crisis-lines">Crisis Support Lines</a></li>
+        <li><a href="#crisis-helplines">HelpLines</a></li>
+      </ul>
+    </li>
+    <li><a href="#planning">3. Planning and Organizational</a>
+      <ul>
+        <li><a href="#plan-todo">To-Do List Template</a></li>
+        <li><a href="#plan-weekly">Weekly Schedule Template</a></li>
+        <li><a href="#plan-budget">Monthly Budgeting Template</a></li>
+        <li><a href="#plan-eating">Mindful Eating Tracker</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<!-- ==================== 1. ADVOCACY AND COMMUNITY ==================== -->
+<h2 class="section-title" id="advocacy">1. Advocacy and Community</h2>
+
+<!-- 1.1 Disclaimer -->
+<h3 class="sub-title" id="disclaimer">1.1 Disclaimer</h3>
+<div class="disclaimer-box">
+  <p>This section is intended as a resource hub for neurodivergent advocacy and community support. The list of resources is not exhaustive, and some resources may be more active than others. There are many groups and spaces listed here, and it is completely okay to explore them at your own pace. Finding a community that feels right may take time, and even if you find one that fits well, it may not always be perfect. These resources are offered for those seeking connection or information, but engaging with them is not necessary for navigating or exploring neurodivergent identities. Feedback and suggestions for additional resources are always welcome.</p>
+</div>
+
+<!-- 1.2 Global Advocacy Resources -->
+<h3 class="sub-title" id="global-advocacy">1.2 Global Advocacy Resources</h3>
+
+<h4 class="cat-title" id="ga-general">General Neurodiversity/Disability</h4>
+<ul class="resource-list">
+  <li><a href="https://council-for-learning-disabilities.org/">Council for Learning Disabilities</a></li>
+  <li><a href="https://disabilityvisibilityproject.com">Disability Visibility Project</a></li>
+  <li><a href="https://www.everythingneurodiversity.com">Everything Neurodiversity</a></li>
+  <li><a href="https://ldaamerica.org/">Learning Disabilities Association of America</a></li>
+  <li><a href="https://www.ndrn.org">National Disability Rights Network</a></li>
+  <li><a href="https://www.neurodnetwork.com/">Neurodevelopmental Neurodiversity Network</a></li>
+  <li><a href="https://neurodivergentrebel.com/">Neurodivergent Rebel</a></li>
+  <li><a href="https://www.neurodiversitynetwork.net/">Neurodiversity Network</a></li>
+  <li><a href="https://neurodiversitywellness.com">Neurodiversity Wellness</a></li>
+  <li><a href="https://neurohubcommunity.org/">Neurohub Community Ltd</a></li>
+  <li><a href="https://www.theneurodiversitynetwork.com/">The Neurodiversity Network</a></li>
+  <li><a href="https://www.understood.org">Understood.org</a></li>
+</ul>
+
+<h4 class="cat-title" id="ga-autism">Autism-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.aane.org">Association for Autism and Neurodiversity (AANE)</a></li>
+  <li><a href="https://autismacceptance.com">Autism Acceptance</a></li>
+  <li><a href="https://autisticandunapologetic.com/">Autistic and Unapologetic</a></li>
+  <li><a href="https://www.aascend.org">Autism Aspergers Spectrum Coalition for Education Networking and Development (AASCEND)</a></li>
+  <li><a href="https://autismlevelup.com">Autism Level UP!</a></li>
+  <li><a href="https://autismsociety.org">Autism Society of America</a></li>
+  <li><a href="https://autisticadvocacy.org">Autistic Self Advocacy Network (ASAN)</a></li>
+  <li><a href="https://www.autisticality.co.uk/">Autisticality</a></li>
+  <li><a href="https://collegeautismnetwork.org">College Autism Network</a></li>
+  <li><a href="https://embrace-autism.com">Embrace Autism</a></li>
+  <li><a href="https://grasp.org">Global and Regional Asperger Syndrome Partnership (GRASP)</a></li>
+  <li><a href="https://grasp.org">Global &amp; Regional Autism Spectrum Partnership</a></li>
+  <li><a href="https://www.pdasociety.org.uk">Pathological Demand Avoidance Society</a></li>
+  <li><a href="https://the-art-of-autism.com/">The Art of Autism</a></li>
+  <li><a href="https://thinkingautismguide.com">Thinking Person&rsquo;s Guide to Autism</a></li>
+</ul>
+
+<h4 class="cat-title" id="ga-adhd">ADHD-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.additudemag.com">ADDitude Magazine</a></li>
+  <li><a href="https://apsard.org/">American Professional Society of ADHD and Related Disorders (APSARD)</a></li>
+  <li><a href="https://add.org/">Attention Deficit Disorder Association (ADDA)</a></li>
+  <li><a href="https://chadd.org/">Children and Adults with Attention-Deficit Hyperactivity Disorder (CHADD)</a></li>
+</ul>
+
+<h4 class="cat-title" id="ga-other">Other Neurodivergent Identities</h4>
+<ul class="resource-list">
+  <li><a href="https://www.aaidd.org/home">American Association for Intellectual and Developmental Disabilities</a></li>
+  <li><a href="https://dyspraxiausa.org/">Dyspraxia Foundation USA</a></li>
+  <li><a href="https://dyslexiaida.org/">International Dyslexia Association</a></li>
+  <li><a href="https://www.madebydyslexia.org/">Made By Dyslexia</a></li>
+  <li><a href="https://sensoryhealth.org/">STAR Institute for Sensory Processing</a></li>
+  <li><a href="https://www.asha.org/">The American Speech-Language-Hearing Association (ASHA)</a></li>
+  <li><a href="https://nvld.org/">The Non-Verbal Learning Disorder (NVLD) Project</a></li>
+  <li><a href="https://tourette.org/">Tourette Association of America</a></li>
+  <li><a href="https://worlddyslexiafoundation.info/">World Dyslexia Foundation</a></li>
+</ul>
+
+<!-- 1.3 Facebook Groups -->
+<h3 class="sub-title page-break" id="facebook">1.3 Facebook Groups</h3>
+
+<h4 class="cat-title" id="fb-general">General Neurodiversity/Disability</h4>
+<ul class="resource-list">
+  <li><a href="https://www.facebook.com/people/Everything-Neurodiversity/61573824209318/#">Everything Neurodiversity</a></li>
+  <li><a href="https://www.facebook.com/groups/feralneurodivergentragingmemeposting/">Feral Neurodivergent Raging Meme Posting</a></li>
+  <li><a href="https://www.facebook.com/groups/globalneurodivergentcommunity/">Global Neurodivergent Community</a></li>
+  <li><a href="https://www.facebook.com/groups/happyneurodivergentlife/">Happy Neurodivergent Life</a></li>
+  <li><a href="https://www.facebook.com/groups/1019372002006210/">Neurodivergent Adulting</a></li>
+  <li><a href="https://www.facebook.com/groups/599424792272220/">Neurodivergent Adults</a></li>
+  <li><a href="https://www.facebook.com/groups/1478274849432790/">Neurodivergent Memes &amp; Camaraderie</a></li>
+  <li><a href="https://www.facebook.com/groups/neurodivergentmemes/">Neurodivergent Memes, Jokes, Hacks &amp; Blogs</a></li>
+  <li><a href="https://www.facebook.com/groups/tmyndwtmynd/">Tell Me You&rsquo;re Neurodivergent Without Telling Me You&rsquo;re Neurodivergent</a></li>
+</ul>
+
+<h4 class="cat-title" id="fb-audhd">Autism/ADHD (AuDHD)-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.facebook.com/groups/adultadhdsupport/">Adult ADHD/ADD Support Group</a></li>
+  <li><a href="https://m.facebook.com/groups/982380406542493/">AuDHD Adults</a></li>
+  <li><a href="https://www.facebook.com/groups/1923213938571582/">AuDHD Adults Support &amp; Advice Group</a></li>
+  <li><a href="https://www.facebook.com/groups/audhdsupport/">AuDHD and Neurodivergent Support Community</a></li>
+  <li><a href="https://www.facebook.com/groups/autisticadultswithadhd/">Autistic Adults with ADHD</a></li>
+  <li><a href="https://www.facebook.com/groups/1042448020420687/">Unmasking AuDHD Her</a></li>
+</ul>
+
+<h4 class="cat-title" id="fb-autism">Autism-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.facebook.com/groups/actuallyautisticadults/">Actually Autistic Adults</a></li>
+  <li><a href="https://www.facebook.com/groups/245941210308822/">Adult Autism Community</a></li>
+  <li><a href="https://www.facebook.com/groups/adultingonthespectrum/">Adulting On The Spectrum</a></li>
+  <li><a href="https://www.facebook.com/groups/618088716830978/">Adults Living with High Functioning Autism</a></li>
+  <li><a href="https://www.facebook.com/groups/420914814744633/">Adults Living with Level One Autism</a></li>
+  <li><a href="https://www.facebook.com/lifecoachautism/">Adults with Aspergers and High-Functioning Autism - Support Group</a></li>
+  <li><a href="https://www.facebook.com/groups/autismacceptance/">Autism Acceptance</a></li>
+  <li><a href="https://www.facebook.com/AutisticandUnapologetic/">Autistic and Unapologetic</a></li>
+  <li><a href="https://www.facebook.com/groups/autisticcomedy01/">Autistic Comedy</a></li>
+  <li><a href="https://www.facebook.com/groups/askingautistics/">Asking Autistics</a></li>
+  <li><a href="https://www.facebook.com/helpingautisticspage/">Asking Autistics About Helping Autistics</a></li>
+  <li><a href="https://www.facebook.com/groups/autisminclusivity/">Autism Inclusivity</a></li>
+  <li><a href="https://www.facebook.com/autisticnotweird/">Autistic Not Weird</a></li>
+  <li><a href="https://www.facebook.com/Autisticality/">Autisticality</a></li>
+  <li><a href="https://www.facebook.com/groups/autisticsworldwide/">Autistics Worldwide</a></li>
+  <li><a href="https://www.facebook.com/lifecoachautism/">High Functioning Adults with Asperger Syndrome</a></li>
+  <li><a href="https://www.facebook.com/groups/867532560256848/">Embrace Autism Community</a></li>
+</ul>
+
+<h4 class="cat-title" id="fb-adhd">ADHD-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.facebook.com/groups/212939948829858/">ADHD Adults - Learning to Live with ADHD</a></li>
+  <li><a href="https://www.facebook.com/groups/1923213938571582/">ADHD Adults Support &amp; Advice Group</a></li>
+  <li><a href="https://www.facebook.com/groups/990566614768798/">ADHD Diagnosed in Adulthood</a></li>
+  <li><a href="https://www.facebook.com/groups/additudemag/">ADDitude - ADHD Support Group for Adults</a></li>
+  <li><a href="https://www.facebook.com/AdultADHDGroup/">Adult ADHD Support Group</a></li>
+  <li><a href="https://www.facebook.com/groups/596779167010533/">Adults with ADHD</a></li>
+</ul>
+
+<h4 class="cat-title" id="fb-other">Other Neurodivergent Identities</h4>
+<ul class="resource-list">
+  <li><a href="https://m.facebook.com/groups/1748281322148784/">Adult Dyslexia support group</a></li>
+  <li><a href="https://m.facebook.com/groups/622702841182286/">Adults with Dyslexia</a></li>
+  <li><a href="https://m.facebook.com/groups/AdultswithTSsupport/">Adults with Tourette Syndrome Group</a></li>
+  <li><a href="https://m.facebook.com/groups/122185968465/">Auditory Processing Disorder (APD)</a></li>
+  <li><a href="https://m.facebook.com/groups/dyscalculia/">Dyscalculia</a></li>
+  <li><a href="https://m.facebook.com/groups/SPDAdultSupport/">Sensory Processing Disorder Adult Support</a></li>
+  <li><a href="https://m.facebook.com/groups/tourettessyndromesupport/">Tourette Syndrome Support Group</a></li>
+</ul>
+
+<!-- 1.4 Subreddits -->
+<h3 class="sub-title page-break" id="subreddits">1.4 Subreddits</h3>
+
+<h4 class="cat-title" id="sr-general">General Neurodiversity/Disability</h4>
+<ul class="resource-list">
+  <li><a href="https://www.reddit.com/r/aacslp">r/aacslp</a> &ndash; AAC SLP</li>
+  <li><a href="https://www.reddit.com/r/ableism">r/ableism</a> &ndash; Ableism</li>
+  <li><a href="https://www.reddit.com/r/accessibility">r/accessibility</a> &ndash; Accessibility</li>
+  <li><a href="https://www.reddit.com/r/AreTheNTsOkay">r/AreTheNTsOkay</a> &ndash; Are The NTs Okay</li>
+  <li><a href="https://www.reddit.com/r/asknt">r/asknt</a> &ndash; Ask NT</li>
+  <li><a href="https://www.reddit.com/r/assistivetechnology">r/assistivetechnology</a> &ndash; Assistive Technology</li>
+  <li><a href="https://www.reddit.com/r/learningdisabilities">r/learningdisabilities</a> &ndash; Learning Disabilities</li>
+  <li><a href="https://www.reddit.com/r/NDCouples">r/NDCouples</a> &ndash; ND Couples</li>
+  <li><a href="https://www.reddit.com/r/ndpositivity">r/ndpositivity</a> &ndash; ND Positivity</li>
+  <li><a href="https://www.reddit.com/r/Neurodivergent">r/neurodivergent</a> &ndash; Neurodivergent</li>
+  <li><a href="https://www.reddit.com/r/neurodiversity">r/neurodiversity</a> &ndash; Neurodiversity</li>
+  <li><a href="https://www.reddit.com/r/neurolationships">r/neurolationships</a> &ndash; Neurolationships</li>
+</ul>
+
+<h4 class="cat-title" id="sr-audhd">Autism/ADHD (AuDHD)-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.reddit.com/r/audhd">r/audhd</a> &ndash; AuDHD</li>
+  <li><a href="https://www.reddit.com/r/audhdmemes">r/audhdmemes</a> &ndash; AuDHD Memes</li>
+  <li><a href="https://www.reddit.com/r/AutisticWithADHD">r/AutisticWithADHD</a> &ndash; Autistic With ADHD</li>
+</ul>
+
+<h4 class="cat-title" id="sr-autism">Autism-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.reddit.com/r/adultautism">r/adultautism</a> &ndash; Adult Autism</li>
+  <li><a href="https://www.reddit.com/r/aspergers">r/aspergers</a> &ndash; Aspergers</li>
+  <li><a href="https://www.reddit.com/r/aspiememes">r/aspiememes</a> &ndash; Aspie Memes</li>
+  <li><a href="https://www.reddit.com/r/aspiepositivity">r/aspiepositivity</a> &ndash; Aspie Positivity</li>
+  <li><a href="https://www.reddit.com/r/askautism">r/askautism</a> &ndash; Ask Autism</li>
+  <li><a href="https://www.reddit.com/r/autism">r/autism</a> &ndash; Autism</li>
+  <li><a href="https://www.reddit.com/r/autismafterdark">r/autismafterdark</a> &ndash; Autism After Dark</li>
+  <li><a href="https://www.reddit.com/r/autismcertified">r/autismcertified</a> &ndash; Autism Certified</li>
+  <li><a href="https://www.reddit.com/r/autismcore">r/autismcore</a> &ndash; Autism Core</li>
+  <li><a href="https://www.reddit.com/r/autismlevel2and3">r/autismlevel2and3</a> &ndash; Autism Level 2 and 3</li>
+  <li><a href="https://www.reddit.com/r/autismmemes">r/autismmemes</a> &ndash; Autism Memes</li>
+  <li><a href="https://www.reddit.com/r/AutismPride">r/AutismPride</a> &ndash; Autism Pride</li>
+  <li><a href="https://www.reddit.com/r/AutismTraumaSurvivors">r/AutismTraumaSurvivors</a> &ndash; Autism Trauma Survivors</li>
+  <li><a href="https://www.reddit.com/r/AutismTranslated">r/AutismTranslated</a> &ndash; Autism Translated</li>
+  <li><a href="https://www.reddit.com/r/artisticspectrum">r/artisticspectrum</a> &ndash; Artistic Spectrum</li>
+  <li><a href="https://www.reddit.com/r/AutisticAdults">r/AutisticAdults</a> &ndash; Autistic Adults</li>
+  <li><a href="https://www.reddit.com/r/AutisticCreatives">r/AutisticCreatives</a> &ndash; Autistic Creatives</li>
+  <li><a href="https://www.reddit.com/r/autisticdatingtips">r/autisticdatingtips</a> &ndash; Autistic Dating Tips</li>
+  <li><a href="https://www.reddit.com/r/autisticpeeps">r/autisticpeeps</a> &ndash; Autistic Peeps</li>
+  <li><a href="https://www.reddit.com/r/AutisticPride">r/AutisticPride</a> &ndash; Autistic Pride</li>
+  <li><a href="https://www.reddit.com/r/Autistic_safe_space">r/Autistic_safe_space</a> &ndash; Autistic Safe Space</li>
+  <li><a href="https://www.reddit.com/r/ChaoticEvilAutism">r/ChaoticEvilAutism</a> &ndash; Chaotic Evil Autism</li>
+  <li><a href="https://www.reddit.com/r/DisabledAutistics">r/DisabledAutistics</a> &ndash; Disabled Autistics</li>
+  <li><a href="https://www.reddit.com/r/evilautism">r/evilautism</a> &ndash; Evil Autism</li>
+  <li><a href="https://www.reddit.com/r/highsupportneedautism">r/highsupportneedautism</a> &ndash; High Support Need Autism</li>
+  <li><a href="https://www.reddit.com/r/LateDiagnosedAutistic">r/LateDiagnosedAutistic</a> &ndash; Late Diagnosed Autistic</li>
+  <li><a href="https://www.reddit.com/r/PDAAutism">r/PDAAutism</a> &ndash; PDA Autism</li>
+  <li><a href="https://www.reddit.com/r/SpicyAutism">r/SpicyAutism</a> &ndash; Spicy Autism</li>
+  <li><a href="https://www.reddit.com/r/spectrumwithattitude">r/spectrumwithattitude</a> &ndash; Spectrum With Attitude</li>
+  <li><a href="https://www.reddit.com/r/unhingedautism">r/unhingedautism</a> &ndash; Unhinged Autism</li>
+</ul>
+
+<h4 class="cat-title" id="sr-adhd">ADHD-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://www.reddit.com/r/ADHD">r/ADHD</a> &ndash; ADHD</li>
+  <li><a href="https://www.reddit.com/r/adhd_anxiety">r/adhd_anxiety</a> &ndash; ADHD Anxiety</li>
+  <li><a href="https://www.reddit.com/r/adhd_college">r/adhd_college</a> &ndash; ADHD College</li>
+  <li><a href="https://www.reddit.com/r/ADHD_lpt">r/ADHD_lpt</a> &ndash; ADHD Life Pro Tips</li>
+  <li><a href="https://www.reddit.com/r/adhdmeme">r/adhdmeme</a> &ndash; ADHD Meme</li>
+  <li><a href="https://www.reddit.com/r/adhdmemes">r/adhdmemes</a> &ndash; ADHD Memes</li>
+  <li><a href="https://www.reddit.com/r/ADHDers">r/ADHDers</a> &ndash; ADHDers</li>
+  <li><a href="https://www.reddit.com/r/ADHDthriving/">r/ADHDthriving</a></li>
+  <li><a href="https://www.reddit.com/r/AdultADHDSupportGroup">r/AdultADHDSupportGroup</a> &ndash; Adult ADHD Support Group</li>
+  <li><a href="https://www.reddit.com/r/latediagnosisadhd">r/latediagnosisadhd</a> &ndash; Late Diagnosis ADHD</li>
+</ul>
+
+<h4 class="cat-title" id="sr-other">Other Neurodivergent Identities</h4>
+<ul class="resource-list">
+  <li><a href="https://www.reddit.com/r/apraxia">r/apraxia</a> &ndash; Apraxia</li>
+  <li><a href="https://www.reddit.com/r/audiprocdisorder">r/audiprocdisorder</a> &ndash; Auditory Processing Disorder</li>
+  <li><a href="https://www.reddit.com/r/dyscalculia">r/dyscalculia</a> &ndash; Dyscalculia</li>
+  <li><a href="https://www.reddit.com/r/dysgraphia">r/dysgraphia</a> &ndash; Dysgraphia</li>
+  <li><a href="https://www.reddit.com/r/dyslexia">r/dyslexia</a> &ndash; Dyslexia</li>
+  <li><a href="https://www.reddit.com/r/dyspraxia">r/dyspraxia</a> &ndash; Dyspraxia</li>
+  <li><a href="https://www.reddit.com/r/ehlersdanlos">r/ehlersdanlos</a> &ndash; Ehlers Danlos</li>
+  <li><a href="https://www.reddit.com/r/hyperlexia">r/hyperlexia</a> &ndash; Hyperlexia</li>
+  <li><a href="https://www.reddit.com/r/selectivemutism">r/selectivemutism</a> &ndash; Selective Mutism</li>
+  <li><a href="https://www.reddit.com/r/SPD">r/SPD</a> &ndash; Sensory Processing Disorder</li>
+  <li><a href="https://www.reddit.com/r/tourettes">r/tourettes</a> &ndash; Tourettes</li>
+</ul>
+
+<!-- 1.5 Intersectional Spaces -->
+<h3 class="sub-title page-break" id="intersectional">1.5 Intersectional Spaces</h3>
+
+<h4 class="cat-title" id="is-bipoc">BIPOC</h4>
+<ul class="resource-list">
+  <li><a href="https://www.autastic.com">Autastic</a></li>
+  <li><a href="https://www.reddit.com/r/autistic_bipoc">r/autistic_bipoc</a> &ndash; Autistic BIPOC</li>
+  <li><a href="https://www.facebook.com/groups/autisticpoc/">Autistic Black, Brown, Indigenous, Asian, &amp; Mixed-Race People of Color</a></li>
+  <li><a href="https://autismandrace.com/autistic-people-of-color-fund/">Autistic People of Color Fund</a></li>
+  <li><a href="https://www.autisminblack.org/">Autism in Black</a></li>
+  <li><a href="https://www.facebook.com/groups/feralneurodivergentragingmemeposting/posts/1222045739828902/">Feral Neurodivergent BIPOC Posting</a></li>
+  <li><a href="https://m.facebook.com/groups/3463012850674893/">Neurodivergent Black People</a></li>
+  <li><a href="https://www.facebook.com/groups/ndblackwomen/">Neurodivergent Black Women</a></li>
+  <li><a href="https://www.facebook.com/groups/queerneurodivergentblackwomen/">Queer Neurodivergent Black Women</a></li>
+  <li><a href="https://www.facebook.com/groups/sistaswithadhd/">Sistas with ADHD &ndash; Black Women &amp; ADHD</a></li>
+  <li><a href="https://thecolorofautism.org/">The Color of Autism Foundation</a></li>
+</ul>
+
+<h4 class="cat-title" id="is-jewish">Jewish</h4>
+<ul class="resource-list">
+  <li><a href="https://m.facebook.com/groups/2634157746875431/">Autistic Jews</a></li>
+  <li><a href="https://www.jewishautismnetwork.com/">Jewish Autism Network</a></li>
+  <li><a href="https://www.facebook.com/groups/2232413986863790/">Neurodivergent Jews</a></li>
+  <li><a href="https://www.facebook.com/groups/966363114175752/">Neurodiverse Jewish Community</a></li>
+</ul>
+
+<h4 class="cat-title" id="is-lgbtq">LGBTQ+</h4>
+<ul class="resource-list">
+  <li><a href="https://www.facebook.com/groups/feralneurodivergentragingqueerposting/">Feral Neurodivergent Raging Queer Posting</a></li>
+  <li><a href="https://www.reddit.com/r/BisexualswithADHD">r/BisexualswithADHD</a> &ndash; Bisexuals with ADHD</li>
+  <li><a href="https://www.facebook.com/groups/669429897040773/">Disabled, Queer and Fabulous!</a></li>
+  <li><a href="https://www.reddit.com/r/lgbtaspies">r/lgbtaspies</a> &ndash; LGBT Aspies</li>
+  <li><a href="https://www.reddit.com/r/LGBTaspies">r/LGBTaspies</a> &ndash; LGBT Aspies</li>
+  <li><a href="https://www.reddit.com/r/transpies">r/transpies</a> &ndash; Transpies</li>
+  <li><a href="https://rainbowautisticfriends.org/">Rainbow Autistic Friends</a></li>
+</ul>
+
+<h4 class="cat-title" id="is-women">Women/Assigned Female At Birth (AFAB)</h4>
+<ul class="resource-list">
+  <li><a href="https://www.reddit.com/r/adhdwomen">r/adhdwomen</a> &ndash; ADHD Women</li>
+  <li><a href="https://www.reddit.com/r/audhdwomen">r/audhdwomen</a> &ndash; AuDHD Women</li>
+  <li><a href="https://www.reddit.com/r/aspergirls">r/aspergirls</a> &ndash; Aspergirls</li>
+  <li><a href="https://www.facebook.com/groups/autisticadhdburnoutlatediagnosedwomenandf/posts/1157726729550458/">Autistic/ADHD Burnout &amp; Late Diagnosed Women and Femme Support Group</a></li>
+  <li><a href="https://autisticgirlsnetwork.org/">Autistic Girls Network</a></li>
+  <li><a href="https://www.reddit.com/r/AutisticLadies">r/AutisticLadies</a> &ndash; Autistic Ladies</li>
+  <li><a href="https://awnnetwork.org/">Autistic Women and Nonbinary Network (AWNN)</a></li>
+  <li><a href="https://www.facebook.com/groups/womenwithautismauthentically/">Autistic Women+ Living Authentically</a></li>
+  <li><a href="https://www.facebook.com/groups/autisticwomensupport/">Autistic Women Support Group | LGBTQ+ Inclusive | Safe Space</a></li>
+  <li><a href="https://www.reddit.com/r/autisminwomen">r/autisminwomen</a> &ndash; Autism in Women</li>
+  <li><a href="https://www.facebook.com/groups/1401328254916219/">Late &amp; Self Diagnosed Neurodivergent Women&rsquo;s Community</a></li>
+  <li><a href="https://www.facebook.com/groups/9044124412331282/">Late Diagnosed Women with ADHD Support Group</a></li>
+  <li><a href="https://m.facebook.com/groups/461362136916109/">Late-Diagnosed Neurodivergent Women Support Group</a></li>
+  <li><a href="https://www.facebook.com/groups/latediagnosedautisticwomen/">Late-diagnosed Autistic Women &amp; AFABs</a></li>
+  <li><a href="https://www.reddit.com/r/TwoXADHD">r/TwoXADHD</a> &ndash; TwoX ADHD</li>
+  <li><a href="https://www.facebook.com/groups/352290105213579/">Women with Autism / Autistic Women and Girls</a></li>
+</ul>
+
+<!-- 1.6 Substance Use/Addiction Recovery -->
+<h3 class="sub-title page-break" id="substance">1.6 Substance Use/Addiction Recovery Groups</h3>
+
+<h4 class="cat-title" id="su-general">General</h4>
+<ul class="resource-list">
+  <li><a href="https://aa-intergroup.org/meetings/">Alcoholics Anonymous</a></li>
+  <li><a href="https://www.cdaweb.org/meetings">Chemically Dependent Anonymous</a></li>
+  <li>Cocaine Anonymous: <a href="https://ca-online.org/">ca-online.org</a> and <a href="https://ca.org/meetings/online-independent-meetings/">ca.org/meetings/online-independent-meetings</a></li>
+  <li><a href="https://draonline.org/meetings/">Dual Recovery Anonymous</a> (for those with a substance use disorder and another co-occurring mental health disorder)</li>
+  <li><a href="https://www.crystalmeth.org/meetings/">Crystal Meth Anonymous</a></li>
+  <li><a href="https://lifering.org/meeting-menu/">Life Ring Secular Recovery</a> (does not require you to rely on a higher power)</li>
+  <li><a href="https://marijuana-anonymous.org/find-a-meeting/">Marijuana Anonymous</a></li>
+  <li><a href="https://na.org/meetingsearch/">Narcotics Anonymous</a></li>
+  <li><a href="https://nicotine-anonymous.org/find-a-meeting/">Nicotine Anonymous</a></li>
+  <li><a href="https://www.pillsanonymous.org/find-a-virtual-meeting">Pills Anonymous</a></li>
+  <li><a href="https://smartrecovery.org/meeting">SMART Recovery</a> (non-12-step)</li>
+</ul>
+
+<h4 class="cat-title" id="su-nd">Neurodivergent-Specific</h4>
+<ul class="resource-list">
+  <li><a href="https://caddac.ca/programs-events/monday-adhd-sud-peer-led-support-group/">ADHD/Substance Use Disorder Peer-led Support Group</a></li>
+  <li><a href="https://aa-intergroup.org/meetings/autism-and-aa/">Autism And AA Meeting</a></li>
+  <li><a href="https://aa-intergroup.org/meetings/autism-friendly-aa/">Autism Friendly AA Meeting</a></li>
+  <li><a href="https://coda.org/meeting/neurodivergents-in-recovery/">Neurodivergents in Recovery Meeting</a></li>
+</ul>
+<p class="note">*Note: There are ADHDers who also attend the Autism And AA/Autism Friendly AA Meetings!</p>
+
+<!-- ==================== 2. CRISIS SUPPORT ==================== -->
+<h2 class="section-title page-break" id="crisis">2. Crisis Support</h2>
+
+<p class="intro-text">If you feel unsafe and overwhelmed, or are struggling to cope, you do not have to face it alone. The resources below can help you get mental health support (several of which are available 24/7), connect with trained counselors, and access information related to mental health concerns.</p>
+
+<p style="font-size:9.5pt;margin-bottom:0.8em;">Neurodivergent people may be in particular need of these resources. Research indicates that autistic people and ADHDers have high rates of co-occurring mental health disorders and significantly higher suicide risk than the general population. Accessing crisis and helpline resources can provide immediate support, guidance, and connection to understanding communities.</p>
+
+<!-- Immediate Danger -->
+<div class="crisis-box urgent" id="crisis-danger">
+  <h3 class="sub-title" style="margin-top:0;color:#C0392B;">Immediate Danger</h3>
+  <p style="font-size:9.5pt;">Immediate danger means there is a serious and urgent risk of life-threatening harm happening now or very soon. Examples include a suicide attempt or active plan to end your life, overdose, severe injury or uncontrolled bleeding, chest pain or difficulty breathing, loss of consciousness, or experiencing hallucinations and/or delusions commanding to harm self or others.</p>
+  <p style="font-size:11pt;font-weight:700;color:#C0392B;margin-top:0.3em;">Call 911 (U.S. emergency line) or go to the emergency room</p>
+</div>
+
+<!-- Crisis Support Lines -->
+<div class="crisis-box" id="crisis-lines">
+  <h3 class="sub-title" style="margin-top:0;">Crisis Support Lines</h3>
+  <p style="font-size:9.5pt;margin-bottom:0.5em;">A crisis is when you feel unsafe, unable to cope, or at risk of harm but not in immediate danger. Contacting a crisis line connects you with a trained counselor who listens, asks about safety, and helps you stabilize; emergency services are involved only if there is immediate danger and steps cannot be taken for you to stay safe.</p>
+  <div class="crisis-item"><span class="crisis-name">988 Suicide and Crisis LifeLine:</span> <span class="crisis-contact">call or text 988</span></div>
+  <div class="crisis-item"><span class="crisis-name">LGBT National Hotline:</span> <span class="crisis-contact">888-843-4564</span></div>
+  <div class="crisis-item"><span class="crisis-name">National Sexual Assault Hotline:</span> <span class="crisis-contact">call 1-800-656-4673 or text HOPE to 64673</span> &mdash; chat at <a href="https://www.rainn.org/hotline">RAINN.org/hotline</a></div>
+  <div class="crisis-item"><span class="crisis-name">SAGE LGBTQ+ Elder Hotline:</span> <span class="crisis-contact">877-360-5428</span></div>
+  <div class="crisis-item"><span class="crisis-name">SAMHSA National HelpLine (substance use crisis support):</span> <span class="crisis-contact">1-800-662-4357</span></div>
+  <div class="crisis-item"><span class="crisis-name">The Trevor Project (LGBTQ+ youth up to age 25):</span> <span class="crisis-contact">call 1-866-488-7386 or text START to 678678</span> &mdash; chat at <a href="https://www.thetrevorproject.org">thetrevorproject.org</a></div>
+  <div class="crisis-item"><span class="crisis-name">Trans LifeLine:</span> <span class="crisis-contact">1-877-565-8860</span></div>
+  <div class="crisis-item"><span class="crisis-name">Veterans Crisis Line:</span> <span class="crisis-contact">Call 988 then press 1; text 838255</span> &mdash; chat at <a href="https://www.veteranscrisisline.net/get-help-now/chat/">veteranscrisisline.net</a></div>
+</div>
+
+<!-- HelpLines -->
+<div class="crisis-box" id="crisis-helplines">
+  <h3 class="sub-title" style="margin-top:0;">HelpLines</h3>
+  <p style="font-size:9.5pt;margin-bottom:0.5em;">HelpLines provide support, information, and referrals for specific needs or conditions. They connect you with trained staff who can guide you, answer questions, and help you access resources, even if you&rsquo;re not in immediate danger or in a crisis.</p>
+  <div class="crisis-item"><span class="crisis-name">Autism Society National HelpLine:</span> <span class="crisis-contact">1-800-328-8476</span></div>
+  <div class="crisis-item"><span class="crisis-name">California Department of Developmental Services HelpLine:</span> <span class="crisis-contact">833-815-2337</span></div>
+  <div class="crisis-item"><span class="crisis-name">Children and Adults with Attention-Deficit/Hyperactivity Disorder Specialist Line:</span> <span class="crisis-contact">866-200-8098</span></div>
+  <div class="crisis-item"><span class="crisis-name">Diabulimia Helpline:</span> <span class="crisis-contact">1-425-985-3635</span></div>
+  <div class="crisis-item"><span class="crisis-name">Friendship Line (for people who just want to talk):</span> <span class="crisis-contact">888-670-1360</span></div>
+  <div class="crisis-item"><span class="crisis-name">National Alliance for Eating Disorders HelpLine:</span> <span class="crisis-contact">1-866-662-1235</span></div>
+  <div class="crisis-item"><span class="crisis-name">National Alliance on Mental Illness (NAMI) HelpLine:</span> <span class="crisis-contact">1-800-950-6264</span></div>
+  <div class="crisis-item"><span class="crisis-name">National Association of Anorexia Nervosa and Associated Disorders:</span> <span class="crisis-contact">1-888-375-7767</span></div>
+  <div class="crisis-item"><span class="crisis-name">Neurodivergent Friends:</span> <span class="crisis-contact">850-938-3233</span></div>
+</div>
+
+<!-- ==================== 3. PLANNING AND ORGANIZATIONAL ==================== -->
+<h2 class="section-title page-break" id="planning">3. Planning and Organizational</h2>
+
+<p class="intro-text">When a planning or organizational tool feels confusing or overwhelming to use, it becomes harder to start and easier to avoid. A lot of the templates available online are packed with extra tabs, complicated formulas, and detailed systems that can feel like too much, especially for those navigating executive dysfunction. These templates were created to feel more clear, practical, and approachable. The goal is to offer structure that supports you, not something else to figure out.</p>
+
+<div class="disclaimer-box" style="margin-bottom:1em;">
+  <p style="margin:0;">Please note that the linked documents cannot be edited directly. To complete your own version, in each file you can click File &rarr; Make a copy to create an editable copy in your Google Drive. You may also click File &rarr; Download to save it in your preferred format (e.g., PDF or Word document), or use the printer icon (or Ctrl+P) to print a hard copy.</p>
+</div>
+
+<div class="template-item" id="plan-todo">
+  <h4>To-Do List Template</h4>
+  <p>This is an interactive to-do list that updates as you type into it and provides a space to categorize tasks by type and urgency. Some people prefer a simple running list instead of mapping out their entire day hour by hour, especially if their energy shifts throughout the day or they struggle with task initiation.</p>
+  <a class="tpl-link" href="https://docs.google.com/spreadsheets/d/1MBg847BqnM9E8RowrczTbCUtPxV8MIY06Ie727ON4ow/edit?usp=sharing">Open To-Do List Template &rarr;</a>
+</div>
+
+<div class="template-item" id="plan-weekly">
+  <h4>Weekly Schedule Template</h4>
+  <p>For those who like to see specific days and times laid out, this weekly schedule provides a block by block view of the week. It can help build consistent routines and create a sense of predictability. This format may work well for visual planners and for anyone who benefits from seeing the whole picture before deciding where tasks fit or how tasks should be ordered in their to-do list.</p>
+  <a class="tpl-link" href="https://docs.google.com/spreadsheets/d/19IRkI08H_lEJtkSZTvLvgxEdtFDvoxhlGoYBLpiYs_I/edit?usp=sharing">Open Weekly Schedule Template &rarr;</a>
+</div>
+
+<div class="template-item" id="plan-budget">
+  <h4>Monthly Budgeting Template</h4>
+  <p>Budgeting can feel intimidating when spreadsheets are packed with formulas and endless categories. This template focuses on the essentials so you can clearly see income, main expenses, variable spending, and savings without getting lost in the details. The intention is to make money management feel more doable and easier to take on.</p>
+  <a class="tpl-link" href="https://docs.google.com/spreadsheets/d/1FaUKmk-Ph7_z2HleyQgxUH5YkPMjSwcKXUNqN7TISes/edit?usp=sharing">Open Monthly Budgeting Template &rarr;</a>
+</div>
+
+<div class="template-item" id="plan-eating">
+  <h4>Mindful Eating Tracker</h4>
+  <p>This tracker is designed to support eating awareness, specifically about hunger and fullness cues, without focusing on calories or numbers on a scale. It may be helpful for emotional eaters, ADHDers who tend to zone out while eating, people with sensory sensitivities, or those working toward a more intuitive relationship with food. Instead of tracking for control, it encourages building a more connected approach to eating.</p>
+  <a class="tpl-link" href="https://docs.google.com/spreadsheets/d/199l0-G91n10kZkRC8oU_IsBio082dQLsJd8HDqUmwew/edit?usp=sharing">Open Mindful Eating Tracker &rarr;</a>
+</div>
+
+<p class="footer-note">&copy; 2025 Lynnette Hersh. All rights reserved.</p>
+
+</body>
+</html>
